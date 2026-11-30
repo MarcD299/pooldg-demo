@@ -1,607 +1,127 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "games": [
     {
-      "id": 2026020415,
-      "match": "Canadiens 2-6-",
-      "away": "Canadiens",
-      "home": "Golden Knights",
-      "score": "2-6"
-    },
-    {
-      "id": 2026020416,
-      "match": "Lightning 2-1-",
-      "away": "Lightning",
-      "home": "Panthers",
-      "score": "2-1"
-    },
-    {
-      "id": 2026020417,
-      "match": "Predators 3-2-",
-      "away": "Predators",
-      "home": "Red Wings",
-      "score": "3-2"
-    },
-    {
-      "id": 2026020418,
-      "match": "Jets 1-2-",
-      "away": "Jets",
-      "home": "Devils",
-      "score": "1-2"
-    },
-    {
-      "id": 2026020419,
-      "match": "Flames 0-1-",
-      "away": "Flames",
-      "home": "Rangers",
-      "score": "0-1"
-    },
-    {
-      "id": 2026020420,
-      "match": "Maple Leafs 2-3-",
-      "away": "Maple Leafs",
-      "home": "Penguins",
+      "id": 2026020428,
+      "match": "Wild 2-3-",
+      "away": "Wild",
+      "home": "Blackhawks",
       "score": "2-3"
     },
     {
-      "id": 2026020421,
-      "match": "Senators 2-3-",
-      "away": "Senators",
-      "home": "Hurricanes",
-      "score": "2-3"
-    },
-    {
-      "id": 2026020422,
-      "match": "Capitals 4-1-",
-      "away": "Capitals",
-      "home": "Blues",
-      "score": "4-1"
-    },
-    {
-      "id": 2026020423,
-      "match": "Islanders 2-1-",
-      "away": "Islanders",
-      "home": "Flyers",
-      "score": "2-1"
-    },
-    {
-      "id": 2026020424,
-      "match": "Mammoth 4-7-",
-      "away": "Mammoth",
-      "home": "Stars",
-      "score": "4-7"
-    },
-    {
-      "id": 2026020425,
-      "match": "Sharks 3-6-",
-      "away": "Sharks",
-      "home": "Avalanche",
-      "score": "3-6"
-    },
-    {
-      "id": 2026020426,
-      "match": "Ducks 4-5-",
-      "away": "Ducks",
-      "home": "Kings",
-      "score": "4-5"
-    },
-    {
-      "id": 2026020427,
-      "match": "Oilers 3-2-",
-      "away": "Oilers",
-      "home": "Kraken",
-      "score": "3-2"
+      "id": 2026020429,
+      "match": "Canucks 3-4-",
+      "away": "Canucks",
+      "home": "Bruins",
+      "score": "3-4"
     }
   ],
   "rule": "1 pt par point de patineur; 2 pts par victoire de gardien (DP = 0 pt, règle démo).",
   "poolers": [
     {
-      "name": "DALLAS",
-      "pts": 20,
-      "details": [
-        {
-          "player": "Kirill Marchenko",
-          "team": "TOR",
-          "pts": 1,
-          "g": 0,
-          "a": 1
-        },
-        {
-          "player": "Jason Robertson",
-          "team": "DAL",
-          "pts": 4,
-          "g": 2,
-          "a": 2
-        },
-        {
-          "player": "Cole Caufield",
-          "team": "MTL",
-          "pts": 1,
-          "g": 0,
-          "a": 1
-        },
-        {
-          "player": "Carter Verhaeghe",
-          "team": "FLA",
-          "pts": 1,
-          "g": 1,
-          "a": 0
-        },
-        {
-          "player": "Mikael Granlund",
-          "team": "ANA",
-          "pts": 2,
-          "g": 0,
-          "a": 2
-        },
-        {
-          "player": "Miro Heiskanen",
-          "team": "DAL",
-          "pts": 5,
-          "g": 1,
-          "a": 4
-        },
-        {
-          "player": "Rasmus Andersson",
-          "team": "VGK",
-          "pts": 2,
-          "g": 0,
-          "a": 2
-        },
-        {
-          "player": "Shea Theodore",
-          "team": "VGK",
-          "pts": 1,
-          "g": 0,
-          "a": 1
-        },
-        {
-          "player": "Sam Malinski",
-          "team": "COL",
-          "pts": 1,
-          "g": 0,
-          "a": 1
-        },
-        {
-          "player": "Andrei Vasilevskiy",
-          "team": "TBL",
-          "pts": 2,
-          "g": 0,
-          "a": 0
-        }
-      ]
-    },
-    {
-      "name": "VEGAS",
-      "pts": 13,
-      "details": [
-        {
-          "player": "Sebastian Aho",
-          "team": "CAR",
-          "pts": 1,
-          "g": 1,
-          "a": 0
-        },
-        {
-          "player": "Nick Suzuki",
-          "team": "MTL",
-          "pts": 1,
-          "g": 1,
-          "a": 0
-        },
-        {
-          "player": "Mitch Marner",
-          "team": "VGK",
-          "pts": 2,
-          "g": 0,
-          "a": 2
-        },
-        {
-          "player": "Sidney Crosby",
-          "team": "PIT",
-          "pts": 1,
-          "g": 0,
-          "a": 1
-        },
-        {
-          "player": "Gabriel Landeskog",
-          "team": "COL",
-          "pts": 1,
-          "g": 0,
-          "a": 1
-        },
-        {
-          "player": "William Karlsson",
-          "team": "VGK",
-          "pts": 3,
-          "g": 3,
-          "a": 0
-        },
-        {
-          "player": "Mason Marchment",
-          "team": "SJS",
-          "pts": 1,
-          "g": 0,
-          "a": 1
-        },
-        {
-          "player": "Kris Letang",
-          "team": "PIT",
-          "pts": 1,
-          "g": 1,
-          "a": 0
-        },
-        {
-          "player": "Jake Oettinger",
-          "team": "DAL",
-          "pts": 2,
-          "g": 0,
-          "a": 0
-        }
-      ]
-    },
-    {
       "name": "CAROLINE",
-      "pts": 12,
+      "pts": 3,
       "details": [
         {
-          "player": "Mikko Rantanen",
-          "team": "DAL",
-          "pts": 2,
-          "g": 2,
-          "a": 0
-        },
-        {
-          "player": "Jack Hughes",
-          "team": "NJD",
-          "pts": 1,
-          "g": 1,
-          "a": 0
-        },
-        {
-          "player": "Andrei Svechnikov",
-          "team": "CAR",
-          "pts": 1,
-          "g": 0,
-          "a": 1
-        },
-        {
-          "player": "Artemi Panarin",
-          "team": "LAK",
-          "pts": 3,
-          "g": 2,
-          "a": 1
-        },
-        {
-          "player": "Dylan Guenther",
-          "team": "UTA",
-          "pts": 1,
-          "g": 0,
-          "a": 1
-        },
-        {
-          "player": "Tomas Hertl",
-          "team": "VGK",
-          "pts": 1,
-          "g": 1,
-          "a": 0
-        },
-        {
-          "player": "Evan Bouchard",
-          "team": "EDM",
-          "pts": 3,
-          "g": 1,
-          "a": 2
-        }
-      ]
-    },
-    {
-      "name": "FLORIDE",
-      "pts": 12,
-      "details": [
-        {
-          "player": "Connor McDavid",
-          "team": "EDM",
+          "player": "Marco Rossi",
+          "team": "VAN",
           "pts": 2,
           "g": 1,
           "a": 1
         },
         {
-          "player": "Filip Forsberg",
-          "team": "NSH",
-          "pts": 2,
-          "g": 1,
-          "a": 1
-        },
-        {
-          "player": "Adrian Kempe",
-          "team": "LAK",
+          "player": "Filip Hronek",
+          "team": "VAN",
           "pts": 1,
           "g": 0,
           "a": 1
-        },
-        {
-          "player": "Brock Nelson",
-          "team": "COL",
-          "pts": 4,
-          "g": 3,
-          "a": 1
-        },
-        {
-          "player": "Roman Josi",
-          "team": "NSH",
-          "pts": 1,
-          "g": 0,
-          "a": 1
-        },
-        {
-          "player": "Erik Karlsson",
-          "team": "PIT",
-          "pts": 1,
-          "g": 0,
-          "a": 1
-        },
-        {
-          "player": "Thomas Chabot",
-          "team": "OTT",
-          "pts": 1,
-          "g": 0,
-          "a": 1
-        }
-      ]
-    },
-    {
-      "name": "MONTREAL",
-      "pts": 11,
-      "details": [
-        {
-          "player": "Macklin Celebrini",
-          "team": "SJS",
-          "pts": 2,
-          "g": 1,
-          "a": 1
-        },
-        {
-          "player": "Ivan Barbashev",
-          "team": "VGK",
-          "pts": 1,
-          "g": 0,
-          "a": 1
-        },
-        {
-          "player": "Dylan Larkin",
-          "team": "MTL",
-          "pts": 1,
-          "g": 0,
-          "a": 1
-        },
-        {
-          "player": "Mikhail Sergachev",
-          "team": "UTA",
-          "pts": 1,
-          "g": 0,
-          "a": 1
-        },
-        {
-          "player": "Shayne Gostisbehere",
-          "team": "CAR",
-          "pts": 1,
-          "g": 0,
-          "a": 1
-        },
-        {
-          "player": "Ryker Evans",
-          "team": "SEA",
-          "pts": 1,
-          "g": 1,
-          "a": 0
-        },
-        {
-          "player": "Drew Doughty",
-          "team": "LAK",
-          "pts": 1,
-          "g": 0,
-          "a": 1
-        },
-        {
-          "player": "Ilya Sorokin",
-          "team": "NYI",
-          "pts": 2,
-          "g": 0,
-          "a": 0
-        },
-        {
-          "player": "Sergei Bobrovsky",
-          "team": "TOR",
-          "pts": 1,
-          "g": 0,
-          "a": 0
         }
       ]
     },
     {
       "name": "COLORADO",
-      "pts": 8,
+      "pts": 2,
       "details": [
         {
-          "player": "Jack Eichel",
-          "team": "VGK",
-          "pts": 3,
-          "g": 0,
-          "a": 3
-        },
-        {
-          "player": "Brayden Point",
-          "team": "TBL",
-          "pts": 1,
-          "g": 0,
-          "a": 1
-        },
-        {
-          "player": "Darren Raddysh",
-          "team": "TOR",
+          "player": "Pavel Zacha",
+          "team": "BOS",
           "pts": 2,
           "g": 1,
           "a": 1
-        },
+        }
+      ]
+    },
+    {
+      "name": "MINNESOTA",
+      "pts": 2,
+      "details": [
         {
-          "player": "Luke Hughes",
-          "team": "NJD",
-          "pts": 1,
-          "g": 0,
+          "player": "JJ Peterka",
+          "team": "BOS",
+          "pts": 2,
+          "g": 1,
           "a": 1
-        },
+        }
+      ]
+    },
+    {
+      "name": "TORONTO",
+      "pts": 2,
+      "details": [
         {
-          "player": "Mattias Ekholm",
-          "team": "EDM",
-          "pts": 1,
-          "g": 0,
+          "player": "Morgan Geekie",
+          "team": "BOS",
+          "pts": 2,
+          "g": 1,
           "a": 1
         }
       ]
     },
     {
       "name": "UTAH",
-      "pts": 7,
+      "pts": 1,
       "details": [
         {
-          "player": "Leon Draisaitl",
-          "team": "EDM",
-          "pts": 2,
-          "g": 1,
-          "a": 1
-        },
-        {
-          "player": "Jackson Blake",
-          "team": "CAR",
+          "player": "Brock Boeser",
+          "team": "VAN",
           "pts": 1,
           "g": 0,
           "a": 1
-        },
-        {
-          "player": "Logan Cooley",
-          "team": "UTA",
-          "pts": 2,
-          "g": 2,
-          "a": 0
-        },
-        {
-          "player": "Trevor Zegras",
-          "team": "PHI",
-          "pts": 1,
-          "g": 0,
-          "a": 1
-        },
-        {
-          "player": "Juraj Slafkovský",
-          "team": "MTL",
-          "pts": 1,
-          "g": 1,
-          "a": 0
         }
       ]
     },
     {
-      "name": "MINNESOTA",
-      "pts": 5,
+      "name": "VEGAS",
+      "pts": 1,
       "details": [
         {
-          "player": "Nico Hischier",
-          "team": "NJD",
+          "player": "Charlie McAvoy",
+          "team": "BOS",
           "pts": 1,
           "g": 0,
           "a": 1
-        },
-        {
-          "player": "Anders Lee",
-          "team": "UTA",
-          "pts": 1,
-          "g": 0,
-          "a": 1
-        },
-        {
-          "player": "Collin Graf",
-          "team": "SJS",
-          "pts": 1,
-          "g": 0,
-          "a": 1
-        },
-        {
-          "player": "Adin Hill",
-          "team": "VGK",
-          "pts": 2,
-          "g": 0,
-          "a": 0
         }
       ]
+    },
+    {
+      "name": "DALLAS",
+      "pts": 0,
+      "details": []
+    },
+    {
+      "name": "FLORIDE",
+      "pts": 0,
+      "details": []
+    },
+    {
+      "name": "MONTREAL",
+      "pts": 0,
+      "details": []
     },
     {
       "name": "OTTAWA",
-      "pts": 5,
-      "details": [
-        {
-          "player": "Jake Guentzel",
-          "team": "TBL",
-          "pts": 1,
-          "g": 0,
-          "a": 1
-        },
-        {
-          "player": "Lucas Raymond",
-          "team": "DET",
-          "pts": 2,
-          "g": 1,
-          "a": 1
-        },
-        {
-          "player": "Pavel Buchnevich",
-          "team": "STL",
-          "pts": 1,
-          "g": 1,
-          "a": 0
-        },
-        {
-          "player": "Cutter Gauthier",
-          "team": "ANA",
-          "pts": 1,
-          "g": 1,
-          "a": 0
-        }
-      ]
-    },
-    {
-      "name": "TORONTO",
-      "pts": 5,
-      "details": [
-        {
-          "player": "Steven Stamkos",
-          "team": "NSH",
-          "pts": 1,
-          "g": 1,
-          "a": 0
-        },
-        {
-          "player": "John Tavares",
-          "team": "TOR",
-          "pts": 2,
-          "g": 1,
-          "a": 1
-        },
-        {
-          "player": "Sam Bennett",
-          "team": "FLA",
-          "pts": 1,
-          "g": 0,
-          "a": 1
-        },
-        {
-          "player": "Pierre-Luc Dubois",
-          "team": "WSH",
-          "pts": 1,
-          "g": 1,
-          "a": 0
-        }
-      ]
+      "pts": 0,
+      "details": []
     }
   ]
 }
