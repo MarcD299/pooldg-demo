@@ -2678,17 +2678,17 @@
      "pts": 6
     },
     {
-     "id": null,
+     "id": 8476945,
      "name": "Connor Hellebuyck",
-     "team": "NJ",
+     "team": "NJD",
      "pos": "G",
-     "gp": null,
-     "w": null,
-     "l": null,
-     "otl": null,
-     "a": null,
-     "g": null,
-     "so": 0
+     "gp": 12,
+     "w": 10,
+     "l": 1,
+     "otl": 0,
+     "a": 0,
+     "g": 0,
+     "so": 1
     }
    ],
    "farm": [
