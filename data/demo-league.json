@@ -186,17 +186,17 @@
      "so": 2
     },
     {
-     "id": 8478048,
-     "name": "Igor Shesterkin",
-     "team": "NYR",
+     "id": 8476434,
+     "name": "John Gibson",
+     "team": "DET",
      "pos": "G",
-     "pj": 5,
-     "w": 3,
-     "l": 1,
-     "otl": 0,
-     "a": 1,
-     "g": 1,
-     "so": 0
+     "w": 5,
+     "l": 9,
+     "otl": 1,
+     "a": 0,
+     "g": 0,
+     "so": 1,
+     "pj": 16
     }
    ],
    "bench": [
@@ -221,18 +221,17 @@
      "pts": 4
     },
     {
-     "id": 8476434,
-     "name": "John Gibson",
-     "team": "DET",
+     "id": 8478048,
+     "name": "Igor Shesterkin",
+     "team": "NYR",
      "pos": "G",
-     "gp": 16,
-     "w": 5,
-     "l": 9,
-     "otl": 1,
-     "a": 0,
-     "g": 0,
-     "so": 1,
-     "pj": 16
+     "w": 3,
+     "l": 1,
+     "otl": 0,
+     "a": 1,
+     "g": 1,
+     "so": 0,
+     "gp": 5
     }
    ],
    "farm": [
@@ -418,7 +417,7 @@
     }
    ],
    "sk_pts": 446,
-   "score": 483,
+   "score": 485,
    "picks": {
     "2027": {
      "regular": [
@@ -599,7 +598,7 @@
      ]
     }
    },
-   "go_pts": 37
+   "go_pts": 39
   },
   {
    "name": "FLORIDE",
@@ -1328,15 +1327,6 @@
      "pts": 28
     },
     {
-     "id": 8482259,
-     "name": "Bobby McMann",
-     "team": "SEA",
-     "pos": "C",
-     "g": 3,
-     "a": 4,
-     "pts": 7
-    },
-    {
      "id": 8485366,
      "name": "Matthew Schaefer",
      "team": "NYI",
@@ -1389,6 +1379,15 @@
      "g": 2,
      "a": 6,
      "pts": 8
+    },
+    {
+     "id": 8482093,
+     "name": "Seth Jarvis",
+     "team": "CAR",
+     "pos": "R",
+     "g": 2,
+     "a": 9,
+     "pts": 11
     }
    ],
    "goalies": [
@@ -1421,16 +1420,6 @@
    ],
    "bench": [
     {
-     "id": 8482093,
-     "name": "Seth Jarvis",
-     "team": "CAR",
-     "pos": "R",
-     "gp": 15,
-     "g": 2,
-     "a": 9,
-     "pts": 11
-    },
-    {
      "id": 8481524,
      "name": "Bowen Byram",
      "team": "CHI",
@@ -1453,6 +1442,16 @@
      "g": 0,
      "so": 1,
      "pj": 12
+    },
+    {
+     "id": 8482259,
+     "name": "Bobby McMann",
+     "team": "SEA",
+     "pos": "C",
+     "g": 3,
+     "a": 4,
+     "pts": 7,
+     "gp": 24
     }
    ],
    "farm": [
@@ -1669,8 +1668,8 @@
      "g": null
     }
    ],
-   "sk_pts": 366,
-   "score": 419,
+   "sk_pts": 370,
+   "score": 423,
    "picks": {
     "2027": {
      "regular": [
@@ -2643,17 +2642,17 @@
      "so": 1
     },
     {
-     "id": 8483548,
-     "name": "Brandon Bussi",
-     "team": "CAR",
+     "id": 8476945,
+     "name": "Connor Hellebuyck",
+     "team": "NJD",
      "pos": "G",
-     "pj": 10,
-     "w": 6,
-     "l": 2,
-     "otl": 2,
+     "w": 10,
+     "l": 1,
+     "otl": 0,
      "a": 0,
      "g": 0,
-     "so": 0
+     "so": 1,
+     "pj": 12
     }
    ],
    "bench": [
@@ -2678,17 +2677,17 @@
      "pts": 6
     },
     {
-     "id": 8476945,
-     "name": "Connor Hellebuyck",
-     "team": "NJD",
+     "id": 8483548,
+     "name": "Brandon Bussi",
+     "team": "CAR",
      "pos": "G",
-     "gp": 12,
-     "w": 10,
-     "l": 1,
-     "otl": 0,
+     "w": 6,
+     "l": 2,
+     "otl": 2,
      "a": 0,
      "g": 0,
-     "so": 1
+     "so": 0,
+     "gp": 10
     }
    ],
    "farm": [
@@ -2896,7 +2895,7 @@
     }
    ],
    "sk_pts": 417,
-   "score": 455,
+   "score": 464,
    "picks": {
     "2027": {
      "regular": [
@@ -3077,7 +3076,7 @@
      ]
     }
    },
-   "go_pts": 38
+   "go_pts": 47
   },
   {
    "name": "VEGAS",
@@ -3237,13 +3236,13 @@
      "pts": 13
     },
     {
-     "id": 8476854,
-     "name": "Hampus Lindholm",
-     "team": "BOS",
+     "id": 8480865,
+     "name": "Noah Dobson",
+     "team": "MTL",
      "pos": "D",
-     "g": 1,
-     "a": 5,
-     "pts": 6
+     "g": 0,
+     "a": 9,
+     "pts": 9
     }
    ],
    "goalies": [
@@ -3296,16 +3295,6 @@
      "pts": 2
     },
     {
-     "id": 8480865,
-     "name": "Noah Dobson",
-     "team": "MTL",
-     "pos": "D",
-     "gp": 27,
-     "g": 0,
-     "a": 9,
-     "pts": 9
-    },
-    {
      "id": 8479394,
      "name": "Carter Hart",
      "team": "VGK",
@@ -3318,6 +3307,16 @@
      "g": 0,
      "so": 0,
      "pj": 15
+    },
+    {
+     "id": 8476854,
+     "name": "Hampus Lindholm",
+     "team": "BOS",
+     "pos": "D",
+     "g": 1,
+     "a": 5,
+     "pts": 6,
+     "gp": 26
     }
    ],
    "farm": [
@@ -3510,8 +3509,8 @@
      "g": null
     }
    ],
-   "sk_pts": 303,
-   "score": 369,
+   "sk_pts": 306,
+   "score": 372,
    "picks": {
     "2027": {
      "regular": [
