@@ -3286,14 +3286,14 @@
      "pts": 6
     },
     {
-     "id": null,
+     "id": 8478873,
      "name": "Troy Terry",
      "team": "ANA",
      "pos": "A",
-     "gp": null,
-     "g": null,
-     "a": null,
-     "pts": null
+     "gp": 10,
+     "g": 0,
+     "a": 2,
+     "pts": 2
     },
     {
      "id": 8480865,
@@ -3901,14 +3901,14 @@
      "pts": 5
     },
     {
-     "id": null,
+     "id": 8478500,
      "name": "Ivan Provorov",
-     "team": "CLB",
+     "team": "CBJ",
      "pos": "D",
-     "gp": null,
-     "g": null,
-     "a": null,
-     "pts": null
+     "gp": 13,
+     "g": 2,
+     "a": 0,
+     "pts": 2
     },
     {
      "id": 8475831,
@@ -5748,14 +5748,14 @@
    ],
    "bench": [
     {
-     "id": null,
+     "id": 8478445,
      "name": "Mathew Barzal",
      "team": "NYI",
      "pos": "A",
-     "gp": null,
-     "g": null,
-     "a": null,
-     "pts": null
+     "gp": 8,
+     "g": 1,
+     "a": 4,
+     "pts": 5
     },
     {
      "id": 8477493,
@@ -5778,16 +5778,16 @@
      "pts": 7
     },
     {
-     "id": null,
+     "id": 8479312,
      "name": "Alex Lyon",
      "team": "BUF",
      "pos": "G",
-     "gp": null,
-     "w": null,
-     "l": null,
-     "otl": null,
-     "a": null,
-     "g": null,
+     "gp": 5,
+     "w": 0,
+     "l": 3,
+     "otl": 1,
+     "a": 0,
+     "g": 0,
      "so": 0
     }
    ],
