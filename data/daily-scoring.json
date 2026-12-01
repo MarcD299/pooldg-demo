@@ -1,37 +1,187 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "games": [
     {
-      "id": 2026020428,
-      "match": "Wild 2-3-",
-      "away": "Wild",
-      "home": "Blackhawks",
+      "id": 2026020430,
+      "match": "Senators 3-2-",
+      "away": "Senators",
+      "home": "Predators",
+      "score": "3-2"
+    },
+    {
+      "id": 2026020431,
+      "match": "Hurricanes 5-0-",
+      "away": "Hurricanes",
+      "home": "Rangers",
+      "score": "5-0"
+    },
+    {
+      "id": 2026020432,
+      "match": "Blue Jackets 5-3-",
+      "away": "Blue Jackets",
+      "home": "Penguins",
+      "score": "5-3"
+    },
+    {
+      "id": 2026020433,
+      "match": "Flyers 2-3-",
+      "away": "Flyers",
+      "home": "Maple Leafs",
       "score": "2-3"
     },
     {
-      "id": 2026020429,
-      "match": "Canucks 3-4-",
-      "away": "Canucks",
-      "home": "Bruins",
-      "score": "3-4"
+      "id": 2026020434,
+      "match": "Blackhawks 3-2-",
+      "away": "Blackhawks",
+      "home": "Jets",
+      "score": "3-2"
+    },
+    {
+      "id": 2026020435,
+      "match": "Canadiens 0-1-",
+      "away": "Canadiens",
+      "home": "Mammoth",
+      "score": "0-1"
     }
   ],
   "rule": "1 pt par point de patineur; 2 pts par victoire de gardien (DP = 0 pt, règle démo).",
   "poolers": [
     {
-      "name": "CAROLINE",
-      "pts": 3,
+      "name": "TORONTO",
+      "pts": 8,
       "details": [
         {
-          "player": "Marco Rossi",
-          "team": "VAN",
+          "player": "Steven Stamkos",
+          "team": "NSH",
           "pts": 2,
           "g": 1,
           "a": 1
         },
         {
-          "player": "Filip Hronek",
-          "team": "VAN",
+          "player": "Vincent Trocheck",
+          "team": "UTA",
+          "pts": 1,
+          "g": 1,
+          "a": 0
+        },
+        {
+          "player": "Dylan Cozens",
+          "team": "OTT",
+          "pts": 1,
+          "g": 0,
+          "a": 1
+        },
+        {
+          "player": "Matthew Knies",
+          "team": "CBJ",
+          "pts": 2,
+          "g": 1,
+          "a": 1
+        },
+        {
+          "player": "Linus Ullmark",
+          "team": "OTT",
+          "pts": 2,
+          "g": 0,
+          "a": 0
+        }
+      ]
+    },
+    {
+      "name": "CAROLINE",
+      "pts": 6,
+      "details": [
+        {
+          "player": "Dylan Guenther",
+          "team": "UTA",
+          "pts": 1,
+          "g": 0,
+          "a": 1
+        },
+        {
+          "player": "Karel Vejmelka",
+          "team": "UTA",
+          "pts": 5,
+          "g": 0,
+          "a": 0
+        }
+      ]
+    },
+    {
+      "name": "OTTAWA",
+      "pts": 5,
+      "details": [
+        {
+          "player": "Auston Matthews",
+          "team": "TOR",
+          "pts": 2,
+          "g": 0,
+          "a": 2
+        },
+        {
+          "player": "Tim Stützle",
+          "team": "OTT",
+          "pts": 1,
+          "g": 1,
+          "a": 0
+        },
+        {
+          "player": "Mark Scheifele",
+          "team": "WPG",
+          "pts": 1,
+          "g": 0,
+          "a": 1
+        },
+        {
+          "player": "Travis Konecny",
+          "team": "PHI",
+          "pts": 1,
+          "g": 1,
+          "a": 0
+        }
+      ]
+    },
+    {
+      "name": "UTAH",
+      "pts": 4,
+      "details": [
+        {
+          "player": "Jackson Blake",
+          "team": "CAR",
+          "pts": 1,
+          "g": 1,
+          "a": 0
+        },
+        {
+          "player": "Seth Jarvis",
+          "team": "CAR",
+          "pts": 3,
+          "g": 0,
+          "a": 3
+        }
+      ]
+    },
+    {
+      "name": "COLORADO",
+      "pts": 3,
+      "details": [
+        {
+          "player": "Charlie Coyle",
+          "team": "CBJ",
+          "pts": 1,
+          "g": 1,
+          "a": 0
+        },
+        {
+          "player": "Gabriel Vilardi",
+          "team": "WPG",
+          "pts": 1,
+          "g": 0,
+          "a": 1
+        },
+        {
+          "player": "Darren Raddysh",
+          "team": "TOR",
           "pts": 1,
           "g": 0,
           "a": 1
@@ -39,51 +189,39 @@
       ]
     },
     {
-      "name": "COLORADO",
-      "pts": 2,
-      "details": [
-        {
-          "player": "Pavel Zacha",
-          "team": "BOS",
-          "pts": 2,
-          "g": 1,
-          "a": 1
-        }
-      ]
-    },
-    {
       "name": "MINNESOTA",
-      "pts": 2,
+      "pts": 3,
       "details": [
         {
-          "player": "JJ Peterka",
-          "team": "BOS",
-          "pts": 2,
+          "player": "Zach Werenski",
+          "team": "CBJ",
+          "pts": 3,
           "g": 1,
-          "a": 1
+          "a": 2
         }
       ]
     },
     {
-      "name": "TORONTO",
-      "pts": 2,
+      "name": "MONTREAL",
+      "pts": 3,
       "details": [
         {
-          "player": "Morgan Geekie",
-          "team": "BOS",
-          "pts": 2,
-          "g": 1,
+          "player": "Ryan O'Reilly",
+          "team": "NSH",
+          "pts": 1,
+          "g": 0,
           "a": 1
-        }
-      ]
-    },
-    {
-      "name": "UTAH",
-      "pts": 1,
-      "details": [
+        },
         {
-          "player": "Brock Boeser",
-          "team": "VAN",
+          "player": "Shayne Gostisbehere",
+          "team": "CAR",
+          "pts": 1,
+          "g": 0,
+          "a": 1
+        },
+        {
+          "player": "Travis Sanheim",
+          "team": "PHI",
           "pts": 1,
           "g": 0,
           "a": 1
@@ -92,36 +230,56 @@
     },
     {
       "name": "VEGAS",
-      "pts": 1,
+      "pts": 3,
       "details": [
         {
-          "player": "Charlie McAvoy",
-          "team": "BOS",
+          "player": "Sebastian Aho",
+          "team": "CAR",
+          "pts": 1,
+          "g": 1,
+          "a": 0
+        },
+        {
+          "player": "Sidney Crosby",
+          "team": "PIT",
           "pts": 1,
           "g": 0,
           "a": 1
+        },
+        {
+          "player": "Sean Walker",
+          "team": "CAR",
+          "pts": 1,
+          "g": 1,
+          "a": 0
         }
       ]
     },
     {
       "name": "DALLAS",
-      "pts": 0,
-      "details": []
+      "pts": 1,
+      "details": [
+        {
+          "player": "Evgeni Malkin",
+          "team": "PIT",
+          "pts": 1,
+          "g": 1,
+          "a": 0
+        }
+      ]
     },
     {
       "name": "FLORIDE",
-      "pts": 0,
-      "details": []
-    },
-    {
-      "name": "MONTREAL",
-      "pts": 0,
-      "details": []
-    },
-    {
-      "name": "OTTAWA",
-      "pts": 0,
-      "details": []
+      "pts": 1,
+      "details": [
+        {
+          "player": "Jack Roslovic",
+          "team": "TOR",
+          "pts": 1,
+          "g": 1,
+          "a": 0
+        }
+      ]
     }
   ]
 }
