@@ -1,6 +1,6 @@
 {
   "league": "DG des Pals",
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "method": "Équipes réelles du pool DG DES PALS sur Marqueur, importées le 27 octobre 2026 (actifs, réservistes, recrues). Statistiques de saison LNH; pointage PoolDG : 12 meilleurs attaquants, 6 meilleurs défenseurs, 2 meilleurs gardiens. Statistiques LNH rafraîchies le 2 novembre 2026 (correction Bleyl conservée). Règle de pointage changée le 2 novembre 2026 : actifs seulement (les réservistes ne comptent plus).",
   "scoring_demo": "Pointage : 12 meilleurs attaquants + 6 meilleurs défenseurs (1 pt par point) et 2 meilleurs gardiens (2 pts par victoire, 1 pt par défaite en prolongation ou tirs de barrage, 1 pt par passe, 5 pts par but, +3 pts pour un jeu blanc — donc 5 pts au total pour un jeu blanc). Actifs seulement : les réservistes et les recrues ne comptent jamais.",
   "poolers": [
@@ -86,8 +86,8 @@
           "team": "UTA",
           "pos": "R",
           "g": 7,
-          "a": 10,
-          "pts": 17
+          "a": 11,
+          "pts": 18
         },
         {
           "id": 8478440,
@@ -158,8 +158,8 @@
           "team": "TBL",
           "pos": "D",
           "g": 7,
-          "a": 14,
-          "pts": 21
+          "a": 15,
+          "pts": 22
         },
         {
           "id": 8475167,
@@ -177,8 +177,8 @@
           "name": "Karel Vejmelka",
           "team": "UTA",
           "pos": "G",
-          "pj": 19,
-          "w": 9,
+          "pj": 20,
+          "w": 10,
           "l": 7,
           "otl": 2,
           "a": 1,
@@ -417,8 +417,8 @@
           "pts": null
         }
       ],
-      "sk_pts": 456,
-      "score": 500,
+      "sk_pts": 458,
+      "score": 504,
       "picks": {
         "2027": {
           "regular": [
@@ -599,7 +599,7 @@
           ]
         }
       },
-      "go_pts": 44
+      "go_pts": 46
     },
     {
       "name": "FLORIDE",
@@ -619,9 +619,9 @@
           "name": "Clayton Keller",
           "team": "UTA",
           "pos": "R",
-          "g": 6,
+          "g": 8,
           "a": 25,
-          "pts": 31
+          "pts": 33
         },
         {
           "id": 8477951,
@@ -728,8 +728,8 @@
           "team": "PIT",
           "pos": "D",
           "g": 3,
-          "a": 19,
-          "pts": 22
+          "a": 20,
+          "pts": 23
         },
         {
           "id": 8476885,
@@ -812,7 +812,7 @@
           "name": "Ryan McDonagh",
           "team": "TBL",
           "pos": "D",
-          "gp": 26,
+          "gp": 27,
           "g": 2,
           "a": 4,
           "pts": 6
@@ -888,7 +888,7 @@
           "name": "Hendrix Lapierre",
           "team": "PIT",
           "pos": "C",
-          "gp": 22,
+          "gp": 23,
           "g": 4,
           "a": 6,
           "pts": 10
@@ -948,10 +948,10 @@
           "name": "Brayden Yager",
           "team": "WPG",
           "pos": "C",
-          "gp": 14,
+          "gp": 15,
           "g": 1,
-          "a": 1,
-          "pts": 2
+          "a": 2,
+          "pts": 3
         },
         {
           "id": 8483525,
@@ -1030,18 +1030,18 @@
           "name": "Arturs Silovs",
           "team": "PIT",
           "pos": "G",
-          "gp": 16,
-          "w": 6,
+          "gp": 17,
+          "w": 7,
           "l": 9,
           "otl": 1,
           "a": 0,
           "g": 0,
-          "pj": 16,
+          "pj": 17,
           "so": 2
         }
       ],
-      "sk_pts": 385,
-      "score": 425,
+      "sk_pts": 388,
+      "score": 428,
       "picks": {
         "2027": {
           "regular": [
@@ -1314,9 +1314,9 @@
           "name": "Juraj Slafkovský",
           "team": "MTL",
           "pos": "L",
-          "g": 3,
+          "g": 4,
           "a": 12,
-          "pts": 15
+          "pts": 16
         },
         {
           "id": 8480023,
@@ -1397,9 +1397,9 @@
           "name": "Joel Hofer",
           "team": "STL",
           "pos": "G",
-          "pj": 19,
+          "pj": 20,
           "w": 11,
-          "l": 6,
+          "l": 7,
           "otl": 2,
           "a": 1,
           "g": 0,
@@ -1410,10 +1410,10 @@
           "name": "Stuart Skinner",
           "team": "WPG",
           "pos": "G",
-          "pj": 20,
+          "pj": 21,
           "w": 9,
           "l": 6,
-          "otl": 4,
+          "otl": 5,
           "a": 0,
           "g": 0,
           "so": 0
@@ -1611,10 +1611,10 @@
           "name": "David Reinbacher",
           "team": "MTL",
           "pos": "D",
-          "gp": 4,
+          "gp": 5,
           "g": 0,
-          "a": 0,
-          "pts": 0
+          "a": 1,
+          "pts": 1
         },
         {
           "id": null,
@@ -1669,8 +1669,8 @@
           "g": null
         }
       ],
-      "sk_pts": 377,
-      "score": 430,
+      "sk_pts": 378,
+      "score": 432,
       "picks": {
         "2027": {
           "regular": [
@@ -1851,7 +1851,7 @@
           ]
         }
       },
-      "go_pts": 53
+      "go_pts": 54
     },
     {
       "name": "MONTREAL",
@@ -2109,7 +2109,7 @@
           "name": "Oliver Kapanen",
           "team": "MTL",
           "pos": "C",
-          "gp": 21,
+          "gp": 22,
           "g": 2,
           "a": 2,
           "pts": 4
@@ -2149,20 +2149,20 @@
           "name": "Jack McBain",
           "team": "UTA",
           "pos": "C",
-          "gp": 29,
+          "gp": 30,
           "g": 4,
-          "a": 4,
-          "pts": 8
+          "a": 6,
+          "pts": 10
         },
         {
           "id": 8482110,
           "name": "Dawson Mercer",
           "team": "WPG",
           "pos": "C",
-          "gp": 29,
+          "gp": 30,
           "g": 6,
-          "a": 8,
-          "pts": 14
+          "a": 9,
+          "pts": 15
         },
         {
           "id": null,
@@ -2179,10 +2179,10 @@
           "name": "Cole Perfetti",
           "team": "WPG",
           "pos": "C",
-          "gp": 29,
+          "gp": 30,
           "g": 10,
-          "a": 12,
-          "pts": 22
+          "a": 13,
+          "pts": 23
         },
         {
           "id": 8484958,
@@ -2498,8 +2498,8 @@
           "team": "TBL",
           "pos": "C",
           "g": 15,
-          "a": 17,
-          "pts": 32
+          "a": 18,
+          "pts": 33
         },
         {
           "id": 8482078,
@@ -2534,8 +2534,8 @@
           "team": "STL",
           "pos": "L",
           "g": 7,
-          "a": 7,
-          "pts": 14
+          "a": 8,
+          "pts": 15
         },
         {
           "id": 8483445,
@@ -2758,7 +2758,7 @@
           "name": "Rutger McGroarty",
           "team": "PIT",
           "pos": "R",
-          "gp": 11,
+          "gp": 12,
           "g": 1,
           "a": 3,
           "pts": 4
@@ -2768,7 +2768,7 @@
           "name": "Connor McMichael",
           "team": "STL",
           "pos": "L",
-          "gp": 24,
+          "gp": 25,
           "g": 3,
           "a": 8,
           "pts": 11
@@ -2896,8 +2896,8 @@
           "g": null
         }
       ],
-      "sk_pts": 425,
-      "score": 476,
+      "sk_pts": 427,
+      "score": 478,
       "picks": {
         "2027": {
           "regular": [
@@ -3135,8 +3135,8 @@
           "team": "PIT",
           "pos": "C",
           "g": 6,
-          "a": 11,
-          "pts": 17
+          "a": 12,
+          "pts": 18
         },
         {
           "id": 8476455,
@@ -3347,7 +3347,7 @@
           "name": "Dalibor Dvorsky",
           "team": "STL",
           "pos": "R",
-          "gp": 26,
+          "gp": 27,
           "g": 6,
           "a": 2,
           "pts": 8
@@ -3427,10 +3427,10 @@
           "name": "Jimmy Snuggerud",
           "team": "STL",
           "pos": "R",
-          "gp": 24,
+          "gp": 25,
           "g": 14,
-          "a": 6,
-          "pts": 20
+          "a": 7,
+          "pts": 21
         },
         {
           "id": 8481725,
@@ -3511,8 +3511,8 @@
           "g": null
         }
       ],
-      "sk_pts": 323,
-      "score": 393,
+      "sk_pts": 324,
+      "score": 394,
       "picks": {
         "2027": {
           "regular": [
@@ -3758,9 +3758,9 @@
           "name": "Vincent Trocheck",
           "team": "UTA",
           "pos": "C",
-          "g": 7,
-          "a": 11,
-          "pts": 18
+          "g": 9,
+          "a": 12,
+          "pts": 21
         },
         {
           "id": 8477935,
@@ -4116,13 +4116,13 @@
           "name": "Jacob Fowler",
           "team": "MTL",
           "pos": "G",
-          "gp": 17,
+          "gp": 18,
           "w": 10,
-          "l": 4,
+          "l": 5,
           "otl": 3,
           "a": 0,
           "g": 0,
-          "pj": 17,
+          "pj": 18,
           "so": 2
         },
         {
@@ -4140,8 +4140,8 @@
           "so": 0
         }
       ],
-      "sk_pts": 340,
-      "score": 395,
+      "sk_pts": 343,
+      "score": 398,
       "picks": {
         "2027": {
           "regular": [
@@ -4379,8 +4379,8 @@
           "team": "TBL",
           "pos": "C",
           "g": 5,
-          "a": 14,
-          "pts": 19
+          "a": 15,
+          "pts": 20
         },
         {
           "id": 8475745,
@@ -4442,8 +4442,8 @@
           "team": "MTL",
           "pos": "D",
           "g": 5,
-          "a": 19,
-          "pts": 24
+          "a": 20,
+          "pts": 25
         },
         {
           "id": 8478038,
@@ -4620,7 +4620,7 @@
           "name": "Barrett Hayton",
           "team": "UTA",
           "pos": "C",
-          "gp": 29,
+          "gp": 30,
           "g": 4,
           "a": 10,
           "pts": 14
@@ -4700,10 +4700,10 @@
           "name": "Philip Broberg",
           "team": "STL",
           "pos": "D",
-          "gp": 27,
+          "gp": 28,
           "g": 8,
-          "a": 11,
-          "pts": 19
+          "a": 12,
+          "pts": 20
         },
         {
           "id": null,
@@ -4764,8 +4764,8 @@
           "so": 0
         }
       ],
-      "sk_pts": 344,
-      "score": 401,
+      "sk_pts": 346,
+      "score": 403,
       "picks": {
         "2027": {
           "regular": [
@@ -5029,9 +5029,9 @@
           "name": "Anders Lee",
           "team": "UTA",
           "pos": "L",
-          "g": 5,
-          "a": 9,
-          "pts": 14
+          "g": 6,
+          "a": 10,
+          "pts": 16
         },
         {
           "id": 8478519,
@@ -5215,7 +5215,7 @@
           "name": "Dylan Holloway",
           "team": "STL",
           "pos": "L",
-          "gp": 27,
+          "gp": 28,
           "g": 9,
           "a": 13,
           "pts": 22
@@ -5377,8 +5377,8 @@
           "so": 0
         }
       ],
-      "sk_pts": 338,
-      "score": 379,
+      "sk_pts": 340,
+      "score": 381,
       "picks": {
         "2027": {
           "regular": [
@@ -5597,9 +5597,9 @@
           "name": "Evgeni Malkin",
           "team": "PIT",
           "pos": "C",
-          "g": 9,
-          "a": 14,
-          "pts": 23
+          "g": 10,
+          "a": 15,
+          "pts": 25
         },
         {
           "id": 8477409,
@@ -5643,8 +5643,8 @@
           "team": "PIT",
           "pos": "R",
           "g": 9,
-          "a": 6,
-          "pts": 15
+          "a": 7,
+          "pts": 16
         },
         {
           "id": 8481656,
@@ -5725,8 +5725,8 @@
           "name": "Andrei Vasilevskiy",
           "team": "TBL",
           "pos": "G",
-          "pj": 19,
-          "w": 12,
+          "pj": 20,
+          "w": 13,
           "l": 6,
           "otl": 1,
           "a": 0,
@@ -5799,10 +5799,10 @@
           "name": "Viggo Björck",
           "team": "WPG",
           "pos": "C",
-          "gp": 29,
+          "gp": 30,
           "g": 2,
-          "a": 5,
-          "pts": 7
+          "a": 6,
+          "pts": 8
         },
         {
           "id": 8482737,
@@ -5899,7 +5899,7 @@
           "name": "Ville Koivunen",
           "team": "PIT",
           "pos": "R",
-          "gp": 23,
+          "gp": 24,
           "g": 3,
           "a": 6,
           "pts": 9
@@ -6001,8 +6001,8 @@
           "so": 0
         }
       ],
-      "sk_pts": 295,
-      "score": 336,
+      "sk_pts": 298,
+      "score": 341,
       "picks": {
         "2027": {
           "regular": [
@@ -6183,7 +6183,7 @@
           ]
         }
       },
-      "go_pts": 41
+      "go_pts": 43
     }
   ],
   "picks_rule": "Seulement les 2 années suivant la saison en cours : en 2026-27, choix 2027 et 2028; en 2027-28, choix 2028 et 2029.",

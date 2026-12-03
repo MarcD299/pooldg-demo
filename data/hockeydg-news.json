@@ -1,8 +1,48 @@
 {
-  "date": "2026-12-02",
-  "date_fr": "2 décembre 2026",
+  "date": "2026-12-03",
+  "date_fr": "3 décembre 2026",
   "source": "HockeyDG.com",
   "articles": [
+    {
+      "date": "2026-12-02",
+      "date_fr": "2 décembre 2026",
+      "date_courte": "2 déc.",
+      "league": "NHL",
+      "title": "Hughes et Celebrini se quittent dos à dos : les Devils l'emportent 5-2",
+      "anchor": "article-fr-hughes-et-celebrini-se-quittent-dos-a-dos-les-devils-lemportent-5-2-2026-12-02"
+    },
+    {
+      "date": "2026-12-02",
+      "date_fr": "2 décembre 2026",
+      "date_courte": "2 déc.",
+      "league": "NHL",
+      "title": "Un Lightning décimé débarque au Centre Bell : le Canadien n'a plus d'excuse",
+      "anchor": "article-fr-un-lightning-decime-debarque-au-centre-bell-le-canadien-na-plus-dexcuse-2026-12-02"
+    },
+    {
+      "date": "2026-12-02",
+      "date_fr": "2 décembre 2026",
+      "date_courte": "2 déc.",
+      "league": "QMJHL",
+      "title": "Défi des espoirs : Équipe LCH frappe fort dès le premier match à Chicoutimi",
+      "anchor": "article-fr-defi-des-espoirs-equipe-lch-frappe-fort-des-le-premier-match-a-chicoutimi-2026-12-02"
+    },
+    {
+      "date": "2026-12-02",
+      "date_fr": "2 décembre 2026",
+      "date_courte": "2 déc.",
+      "league": "KHL",
+      "title": "Zharovsky tranche le derby vert : l'espoir du Canadien ne ralentit plus",
+      "anchor": "article-fr-zharovsky-tranche-le-derby-vert-lespoir-du-canadien-ne-ralentit-plus-2026-12-02"
+    },
+    {
+      "date": "2026-12-02",
+      "date_fr": "2 décembre 2026",
+      "date_courte": "2 déc.",
+      "league": "PWHL",
+      "title": "Samedi, tout commence : douze équipes, quatre nouvelles venues et une ligue qui change d'échelle",
+      "anchor": "article-fr-samedi-tout-commence-douze-equipes-quatre-nouvelles-venues-et-une-ligue-qui-change-dechelle-2026-12-02"
+    },
     {
       "date": "2026-12-01",
       "date_fr": "1 décembre 2026",
@@ -10,46 +50,6 @@
       "league": "NHL",
       "title": "Merci, Bergy : le 37 de Patrice Bergeron monte au plafond du TD Garden",
       "anchor": "article-fr-merci-bergy-le-37-de-patrice-bergeron-monte-au-plafond-du-td-garden-2026-12-01"
-    },
-    {
-      "date": "2026-12-01",
-      "date_fr": "1 décembre 2026",
-      "date_courte": "1 déc.",
-      "league": "NHL",
-      "title": "Coup de tonnerre : le Kraken signe Edvinsson à une offre hostile",
-      "anchor": "article-fr-coup-de-tonnerre-le-kraken-signe-edvinsson-a-une-offre-hostile-2026-12-01"
-    },
-    {
-      "date": "2026-12-01",
-      "date_fr": "1 décembre 2026",
-      "date_courte": "1 déc.",
-      "league": "NHL",
-      "title": "Cinq défaites de suite, zéro but : le retour de Demidov ne suffit pas à Utah",
-      "anchor": "article-fr-cinq-defaites-de-suite-zero-but-le-retour-de-demidov-ne-suffit-pas-a-utah-2026-12-01"
-    },
-    {
-      "date": "2026-12-01",
-      "date_fr": "1 décembre 2026",
-      "date_courte": "1 déc.",
-      "league": "KHL",
-      "title": "Kane n'a pas attendu : un combat dès son premier match au Sibir",
-      "anchor": "article-fr-kane-na-pas-attendu-un-combat-des-son-premier-match-au-sibir-2026-12-01"
-    },
-    {
-      "date": "2026-12-01",
-      "date_fr": "1 décembre 2026",
-      "date_courte": "1 déc.",
-      "league": "PWHL",
-      "title": "Rideau sur le camp : Seattle blanchit San Jose et les deux nouvelles venues se quittent à égalité",
-      "anchor": "article-fr-rideau-sur-le-camp-seattle-blanchit-san-jose-et-les-deux-nouvelles-venues-se-quittent-a-egalite-2026-12-01"
-    },
-    {
-      "date": "2026-12-01",
-      "date_fr": "1 décembre 2026",
-      "date_courte": "1 déc.",
-      "league": "LHJMQ",
-      "title": "Saint-Constant aura son équipe : la LHJMQ passe à 19 clubs en 2030",
-      "anchor": "article-fr-saint-constant-aura-son-equipe-la-lhjmq-passe-a-19-clubs-en-2030-2026-12-01"
     }
   ]
 }

@@ -1,43 +1,13 @@
 {
-  "collected": "2026-12-02",
+  "collected": "2026-12-03",
   "source": "Daily Faceoff",
-  "source_detail": "Collecte quotidienne goalies-lineups, 2026-12-01 05:26 HE, groupe injured_reserve (24 equipes couvertes) + 28 entrees du 2026-12-01 pour les equipes non couvertes (CAR, CBJ, CHI, NSH, NYR, OTT, PHI, TOR)",
+  "source_detail": "Collecte quotidienne goalies-lineups, 2026-12-02 05:26 HE, groupe injured_reserve (28 equipes couvertes) + 9 entrees du 2026-12-02 pour les equipes non couvertes (ANA, BOS, NSH, VAN)",
   "players": [
-    {
-      "name": "A.J. Greer",
-      "team": "ANA",
-      "status": "ir",
-      "details": "Greer has been placed on IR with an upper-body injury."
-    },
-    {
-      "name": "Leo Carlsson",
-      "team": "ANA",
-      "status": "dtd",
-      "details": "Carlsson (upper-body) has been placed on IR."
-    },
-    {
-      "name": "Elias Lindholm",
-      "team": "BOS",
-      "status": "ir",
-      "details": "Lindholm (lower-body) has been placed on IR and is expected to be out long term."
-    },
-    {
-      "name": "David Pastrnak",
-      "team": "BOS",
-      "status": "dtd",
-      "details": "Pastrnak (lower-body) has been placed on IR."
-    },
     {
       "name": "Matt Grzelcyk",
       "team": "BUF",
       "status": "ir",
       "details": "Grzelycyk (lower-body) has been placed on IR."
-    },
-    {
-      "name": "Konsta Helenius",
-      "team": "BUF",
-      "status": "ir",
-      "details": "Helenius (upper-body) returned to practice in a non-contact jersey on Tuesday."
     },
     {
       "name": "Tyson Kozak",
@@ -49,7 +19,7 @@
       "name": "Zach Benson",
       "team": "BUF",
       "status": "dtd",
-      "details": "Benson (upper body) skated on Saturday and may travel on the upcoming road trip."
+      "details": "Benson (upper-body) will remain out on Tuesday but is an option to return on Thursday vs. Calgary."
     },
     {
       "name": "Noah Ostlund",
@@ -67,13 +37,49 @@
       "name": "Jonathan Huberdeau",
       "team": "CGY",
       "status": "ir",
-      "details": "Huberdeau (hip) has completed his conditioning stint and been recalled from the Calgary Wranglers (AHL)."
+      "details": "Huberdeau (undisclosed) is considered week-to-week with a new injury."
     },
     {
       "name": "Brennan Othmann",
       "team": "CGY",
       "status": "dtd",
       "details": "Othmann (undisclosed) is out vs. New York on Saturday and is considered day-to-day."
+    },
+    {
+      "name": "Nikolaj Ehlers",
+      "team": "CAR",
+      "status": "out",
+      "details": "Ehlers (lower-body) will remain out on Wednesday vs. Tampa Bay."
+    },
+    {
+      "name": "Logan Stankoven",
+      "team": "CAR",
+      "status": "dtd",
+      "details": "Stankoven (lower-body) will not play on Monday."
+    },
+    {
+      "name": "Bowen Byram",
+      "team": "CHI",
+      "status": "ir",
+      "details": "Byram (upper-body) will miss Chicago's next two games."
+    },
+    {
+      "name": "Connor Bedard",
+      "team": "CHI",
+      "status": "out",
+      "details": "Bedard (shoulder) underwent successful surgery and is expected to miss the next four months."
+    },
+    {
+      "name": "Tyler Bertuzzi",
+      "team": "CHI",
+      "status": "dtd",
+      "details": "Bertuzzi (illness) will not play Monday in Winnipeg."
+    },
+    {
+      "name": "Patrick Kane",
+      "team": "CHI",
+      "status": "ir",
+      "details": "The Blackhawks have placed Patrick Kane (undisclosed) on IR."
     },
     {
       "name": "Josh Manson",
@@ -94,12 +100,6 @@
       "details": "MacKinnon (lower-body) is expected to be out for 12 weeks."
     },
     {
-      "name": "Mackenzie Blackwood",
-      "team": "COL",
-      "status": "dtd",
-      "details": "Blackwood (lower-body) is out vs. San Jose on Saturday."
-    },
-    {
       "name": "Gavin Brindley",
       "team": "COL",
       "status": "dtd",
@@ -109,7 +109,25 @@
       "name": "Martin Necas",
       "team": "COL",
       "status": "dtd",
-      "details": "Necas (lower-body) will not play on Saturday and is considered day-to-day."
+      "details": "Necas (lower-body) is not travelling with the team on their current road trip."
+    },
+    {
+      "name": "Conor Garland",
+      "team": "CBJ",
+      "status": "ir",
+      "details": "Garland (upper body) was at practice in a non-contact jersey on Sunday."
+    },
+    {
+      "name": "Mathieu Olivier",
+      "team": "CBJ",
+      "status": "out",
+      "details": "Olivier is considered week-to-week with an upper-body injury."
+    },
+    {
+      "name": "Denton Mateychuk",
+      "team": "CBJ",
+      "status": "out",
+      "details": "Mateychuk (upper-body) is expected to be out vs. Detroit on Friday."
     },
     {
       "name": "Matt Duchene",
@@ -130,16 +148,16 @@
       "details": "The Stars have placed Lian Bichsel (lower-body) on IR."
     },
     {
-      "name": "Roope Hintz",
+      "name": "Radek Faksa",
       "team": "DAL",
       "status": "dtd",
-      "details": "Hintz (upper-body) missed practice on Monday but will travel on Dallas' upcoming road trip."
+      "details": "Faksa (lower-body) left Tuesday's game vs. Seattle and will not return."
     },
     {
       "name": "Simon Edvinsson",
       "team": "DET",
       "status": "out",
-      "details": "The Red Wings activated Edvinsson (lower-body) off injured reserve on Thursday."
+      "details": "2-year, $23,165,873 contract with the Seattle Kraken. Expires 2028 (RFA)."
     },
     {
       "name": "William Wallinder",
@@ -152,6 +170,12 @@
       "team": "DET",
       "status": "ir",
       "details": "The Red Wings have acquired Sam Montembeault, Michael Hage, Kirby Dach, a 2027 1st Round Pick, a 2029 1st Round Pick, a 2027 2nd Round Pick, and a 2028 4th Round Pick from the Canadiens for Dylan Larkin, a 2028 2nd Round Pick, a 2027 3rd Round Pick."
+    },
+    {
+      "name": "Mason Appleton",
+      "team": "DET",
+      "status": "dtd",
+      "details": "Appleton (undisclosed) will be out vs. Calgary on Tuesday."
     },
     {
       "name": "Alec Regula",
@@ -211,7 +235,7 @@
       "name": "Quinn Hughes",
       "team": "MIN",
       "status": "ir",
-      "details": "Hughes (upper body) will not play on Sunday."
+      "details": "Hughes (upper-body) is close to returning but will remain out on Tuesday in Anaheim."
     },
     {
       "name": "Josh Anderson",
@@ -256,6 +280,12 @@
       "details": "Dillon has been suspended for four games for his hit on Denton Mateychuk."
     },
     {
+      "name": "Jesper Bratt",
+      "team": "NJD",
+      "status": "dtd",
+      "details": "Bratt (upper-body) is expected to be out vs. Ottawa on Thursday."
+    },
+    {
       "name": "Alexander Romanov",
       "team": "NYI",
       "status": "ir",
@@ -278,6 +308,60 @@
       "team": "NYI",
       "status": "out",
       "details": "Duclair will be out for the next 4-6 weeks with a lower-body injury."
+    },
+    {
+      "name": "Igor Shesterkin",
+      "team": "NYR",
+      "status": "ir",
+      "details": "Shesterkin (lower-body) has been placed on Season Ending Injury Reserve."
+    },
+    {
+      "name": "Joe Veleno",
+      "team": "NYR",
+      "status": "ir",
+      "details": "Veleno (lower-body) will be placed on LTIR and is expected to miss 3-to-3.5 months."
+    },
+    {
+      "name": "Adam Sykora",
+      "team": "NYR",
+      "status": "ir",
+      "details": "Sykora (lower body) will miss 4-5 months."
+    },
+    {
+      "name": "Gabriel Perreault",
+      "team": "NYR",
+      "status": "ir",
+      "details": "Perreault (lower-body) is expected to be out for the next 4-6 weeks."
+    },
+    {
+      "name": "Alberts Smits",
+      "team": "NYR",
+      "status": "ir",
+      "details": "Šmits (upper-body) will miss 2-to-3 months."
+    },
+    {
+      "name": "Oliver Bjorkstrand",
+      "team": "NYR",
+      "status": "out",
+      "details": "Bjorkstrand (upper-body) will miss 2-to-3 months."
+    },
+    {
+      "name": "William Eklund",
+      "team": "OTT",
+      "status": "ir",
+      "details": "Eklund (ankle) had surgery on Wednesday and is expected to miss the next 10-12 weeks."
+    },
+    {
+      "name": "Warren Foegele",
+      "team": "OTT",
+      "status": "ir",
+      "details": "Foegele (knee) will miss 3-4 weeks."
+    },
+    {
+      "name": "Nikita Grebenkin",
+      "team": "PHI",
+      "status": "ir",
+      "details": "Grebenkin (upper-body) has been placed on injured reserve."
     },
     {
       "name": "Ryan Graves",
@@ -314,12 +398,6 @@
       "team": "SJS",
       "status": "ir",
       "details": "Sherwood is considered week-to-week with an upper-body injury."
-    },
-    {
-      "name": "Jacob Trouba",
-      "team": "SJS",
-      "status": "dtd",
-      "details": "Trouba (lower-body) will be a game-time decision in New Jersey on Tuesday."
     },
     {
       "name": "Jared McCann",
@@ -361,13 +439,13 @@
       "name": "Jimmy Snuggerud",
       "team": "STL",
       "status": "ir",
-      "details": "Snuggerud (upper-body) has been placed on IR."
+      "details": "Snuggerud (upper-body) returned to practice on Tuesday and will be a game-time decision vs. Pittsburgh on Wednesday."
     },
     {
       "name": "Brandon Carlo",
       "team": "STL",
       "status": "ir",
-      "details": "Carlo (undisclosed) missed practice on Tuesday and is questionable vs. New York on Wednesday."
+      "details": "Carlo (lower-body) returned to practice on Tuesday and will be a game-time decision vs. Pittsburgh on Wednesday."
     },
     {
       "name": "Conor Geekie",
@@ -385,25 +463,61 @@
       "name": "Erik Cernak",
       "team": "TBL",
       "status": "dtd",
-      "details": "Cernak (illness) is out vs. Carolina on Wednesday."
+      "details": "Cernak (illness) is unlikely to play on Wednesday vs. Montreal."
     },
     {
       "name": "Victor Hedman",
       "team": "TBL",
       "status": "dtd",
-      "details": "Hedman (undisclosed) will not play on Saturday."
+      "details": "Hedman (undisclosed) will likely remain out on Wednesday vs. Montreal."
     },
     {
       "name": "Brandon Hagel",
       "team": "TBL",
       "status": "dtd",
-      "details": "Hagel (lower body) will not play on Saturday."
+      "details": "Hagel (lower-body) will likely remain out for Wednesday's game vs. Montreal."
     },
     {
       "name": "Nikita Kucherov",
       "team": "TBL",
       "status": "dtd",
-      "details": "Kucherov (undisclosed) left Saturday's game vs. Florida and is unlikely to return."
+      "details": "Kucherov (undisclosed) will likely miss Wednesday's game vs. Montreal."
+    },
+    {
+      "name": "Anthony Cirelli",
+      "team": "TBL",
+      "status": "dtd",
+      "details": "Cirelli (undisclosed) left practice early on Tuesday and is questionable for Wednesday vs. Montreal."
+    },
+    {
+      "name": "Elvis Merzlikins",
+      "team": "TOR",
+      "status": "ir",
+      "details": "Merzlikins (shoulder) is expected to be out for another 3-to-5 months."
+    },
+    {
+      "name": "Max Domi",
+      "team": "TOR",
+      "status": "ir",
+      "details": "Domi (lower-body) has been added to LTIR."
+    },
+    {
+      "name": "Chris Tanev",
+      "team": "TOR",
+      "status": "ir",
+      "details": "Tanev is out week-to-week  with a lower-body injury."
+    },
+    {
+      "name": "Miles Wood",
+      "team": "TOR",
+      "status": "ir",
+      "details": "Wood has been recalled from the Toronto Marlies (AHL)."
+    },
+    {
+      "name": "Marshall Rifai",
+      "team": "TOR",
+      "status": "ir",
+      "details": "Rifai is week-to-week with a lower-body injury."
     },
     {
       "name": "John Marino",
@@ -448,34 +562,16 @@
       "details": "The Mammoth have recalled Daniil But from Tucson (AHL)."
     },
     {
-      "name": "Thatcher Demko",
-      "team": "VAN",
-      "status": "ir",
-      "details": "Demko (hip) is hopeful to return before Christmas."
-    },
-    {
-      "name": "Elias Pettersson",
-      "team": "VAN",
-      "status": "ir",
-      "details": "Pettersson (upper-body) has been placed on IR retroactive to Nov. 19th."
-    },
-    {
-      "name": "Filip Chytil",
-      "team": "VAN",
-      "status": "dtd",
-      "details": "Chytil (upper-body) has been placed on IR retroactive to November 27th."
-    },
-    {
-      "name": "Elias Nils Pettersson",
-      "team": "VAN",
-      "status": "dtd",
-      "details": "Pettersson (D) left Sunday's game vs. Boston with an undisclosed injury and will not return."
-    },
-    {
       "name": "Noah Hanifin",
       "team": "VGK",
       "status": "out",
       "details": "Hanifin (undisclosed) is considered week-to-week."
+    },
+    {
+      "name": "Trevor Connelly",
+      "team": "VGK",
+      "status": "dtd",
+      "details": "Connelly (lower-body) left Wednesday's game vs. Los Angeles and will not return."
     },
     {
       "name": "Mark Stone",
@@ -520,166 +616,52 @@
       "details": "DeMelo (lower-body) is expected to be out for 4-6 weeks."
     },
     {
-      "name": "Nikolaj Ehlers",
-      "team": "CAR",
-      "status": "out",
-      "details": "Ehlers (lower-body) will remain out on Wednesday vs. Tampa Bay."
-    },
-    {
-      "name": "Bowen Byram",
-      "team": "CHI",
+      "name": "A.J. Greer",
+      "team": "ANA",
       "status": "ir",
-      "details": "Byram (upper-body) will miss Chicago's next two games."
+      "details": "Greer has been placed on IR with an upper-body injury."
     },
     {
-      "name": "Connor Bedard",
-      "team": "CHI",
-      "status": "out",
-      "details": "Bedard (shoulder) underwent successful surgery and is expected to miss the next four months."
-    },
-    {
-      "name": "Tyler Bertuzzi",
-      "team": "CHI",
+      "name": "Leo Carlsson",
+      "team": "ANA",
       "status": "dtd",
-      "details": "Bertuzzi (illness) will not play on Sunday."
+      "details": "Carlsson (upper-body) has been placed on IR."
     },
     {
-      "name": "Patrick Kane",
-      "team": "CHI",
+      "name": "Elias Lindholm",
+      "team": "BOS",
       "status": "ir",
-      "details": "The Blackhawks have placed Patrick Kane (undisclosed) on IR."
+      "details": "Lindholm (lower-body) has been placed on IR and is expected to be out long term."
     },
     {
-      "name": "Jordan Greenway",
-      "team": "CHI",
+      "name": "David Pastrnak",
+      "team": "BOS",
       "status": "dtd",
-      "details": "Greenway (upper body) will not play on Sunday."
+      "details": "Pastrnak (lower-body) has been placed on IR."
     },
     {
-      "name": "Conor Garland",
-      "team": "CBJ",
+      "name": "Thatcher Demko",
+      "team": "VAN",
       "status": "ir",
-      "details": "Garland (upper body) was at practice in a non-contact jersey on Sunday."
+      "details": "Demko (hip) is hopeful to return before Christmas."
     },
     {
-      "name": "Mathieu Olivier",
-      "team": "CBJ",
-      "status": "out",
-      "details": "Olivier is considered week-to-week with an upper-body injury."
-    },
-    {
-      "name": "Denton Mateychuk",
-      "team": "CBJ",
-      "status": "out",
-      "details": "Mateychuk (upper-body) is expected to be out vs. Detroit on Friday."
-    },
-    {
-      "name": "Igor Shesterkin",
-      "team": "NYR",
+      "name": "Elias Pettersson",
+      "team": "VAN",
       "status": "ir",
-      "details": "Shesterkin (lower-body) has been placed on Season Ending Injury Reserve."
+      "details": "Pettersson (upper-body) has been placed on IR retroactive to Nov. 19th."
     },
     {
-      "name": "Joe Veleno",
-      "team": "NYR",
-      "status": "ir",
-      "details": "Veleno (lower-body) will be placed on LTIR and is expected to miss 3-to-3.5 months."
-    },
-    {
-      "name": "Adam Sykora",
-      "team": "NYR",
-      "status": "ir",
-      "details": "Sykora (lower body) will miss 4-5 months."
-    },
-    {
-      "name": "Gabriel Perreault",
-      "team": "NYR",
-      "status": "ir",
-      "details": "Perreault (lower-body) is expected to be out for the next 4-6 weeks."
-    },
-    {
-      "name": "Alberts Smits",
-      "team": "NYR",
-      "status": "ir",
-      "details": "Šmits (upper-body) will miss 2-to-3 months."
-    },
-    {
-      "name": "Pavel Dorofeyev",
-      "team": "NYR",
-      "status": "ir",
-      "details": "Dorofeyev (lower body) will remain out of the lineup on Saturday."
-    },
-    {
-      "name": "Oliver Bjorkstrand",
-      "team": "NYR",
-      "status": "out",
-      "details": "Bjorkstrand (upper-body) will miss 2-to-3 months."
-    },
-    {
-      "name": "William Eklund",
-      "team": "OTT",
-      "status": "ir",
-      "details": "Eklund (ankle) had surgery on Wednesday and is expected to miss the next 10-12 weeks."
-    },
-    {
-      "name": "Warren Foegele",
-      "team": "OTT",
-      "status": "ir",
-      "details": "Foegele (knee) will miss 3-4 weeks."
-    },
-    {
-      "name": "Nikita Grebenkin",
-      "team": "PHI",
-      "status": "ir",
-      "details": "Grebenkin (upper-body) has been placed on injured reserve."
-    },
-    {
-      "name": "Matvei Michkov",
-      "team": "PHI",
+      "name": "Filip Chytil",
+      "team": "VAN",
       "status": "dtd",
-      "details": "Michkov (illness) is out vs. New York on Saturday."
+      "details": "Chytil (upper-body) has been placed on IR retroactive to November 27th."
     },
     {
-      "name": "Owen Tippett",
-      "team": "PHI",
+      "name": "Elias Nils Pettersson",
+      "team": "VAN",
       "status": "dtd",
-      "details": "Tippett (lower-body) will be out vs. New York on Saturday."
-    },
-    {
-      "name": "Elvis Merzlikins",
-      "team": "TOR",
-      "status": "ir",
-      "details": "Merzlikins (shoulder) is expected to be out for another 3-to-5 months."
-    },
-    {
-      "name": "Max Domi",
-      "team": "TOR",
-      "status": "ir",
-      "details": "Domi (lower-body) has been added to LTIR."
-    },
-    {
-      "name": "Chris Tanev",
-      "team": "TOR",
-      "status": "ir",
-      "details": "Tanev (lower-body) has been placed on IR."
-    },
-    {
-      "name": "Miles Wood",
-      "team": "TOR",
-      "status": "ir",
-      "details": "Wood has been recalled from the Toronto Marlies (AHL)."
-    },
-    {
-      "name": "Marshall Rifai",
-      "team": "TOR",
-      "status": "ir",
-      "details": "Rifai is week-to-week with a lower-body injury."
-    },
-    {
-      "name": "Dakota Joshua",
-      "team": "TOR",
-      "status": "dtd",
-      "details": "Joshua (illness) is out vs. Boston on Friday."
+      "details": "Pettersson (D) left Sunday's game vs. Boston with an undisclosed injury and will not return."
     },
     {
       "name": "William Trudeau",
