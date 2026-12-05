@@ -1,8 +1,40 @@
 {
-  "date": "2026-12-04",
-  "date_fr": "4 décembre 2026",
+  "date": "2026-12-05",
+  "date_fr": "5 décembre 2026",
   "source": "HockeyDG.com",
   "articles": [
+    {
+      "date": "2026-12-04",
+      "date_fr": "4 décembre 2026",
+      "date_courte": "4 déc.",
+      "league": "NHL",
+      "title": "Dix buts et une soirée d'histoire : les Rangers écrasent les Sharks 10-3",
+      "anchor": "article-fr-dix-buts-et-une-soiree-dhistoire-les-rangers-ecrasent-les-sharks-10-3-2026-12-04"
+    },
+    {
+      "date": "2026-12-04",
+      "date_fr": "4 décembre 2026",
+      "date_courte": "4 déc.",
+      "league": "NHL",
+      "title": "Vancouver n'en finit plus de compter ses blessés : Pettersson, Chytil et Buium sur la touche",
+      "anchor": "article-fr-vancouver-nen-finit-plus-de-compter-ses-blesses-pettersson-chytil-et-buium-sur-la-touche-2026-12-04"
+    },
+    {
+      "date": "2026-12-04",
+      "date_fr": "4 décembre 2026",
+      "date_courte": "4 déc.",
+      "league": "KHL",
+      "title": "Sept buts et un blanchissage : Minsk corrige l'Amiral 7-0",
+      "anchor": "article-fr-sept-buts-et-un-blanchissage-minsk-corrige-lamiral-7-0-2026-12-04"
+    },
+    {
+      "date": "2026-12-03",
+      "date_fr": "3 décembre 2026",
+      "date_courte": "3 déc.",
+      "league": "NHL",
+      "title": "Détroit égale l'offre hostile : Simon Edvinsson reste un Red Wing",
+      "anchor": "article-fr-detroit-egale-loffre-hostile-simon-edvinsson-reste-un-red-wing-2026-12-03"
+    },
     {
       "date": "2026-12-03",
       "date_fr": "3 décembre 2026",
@@ -18,38 +50,6 @@
       "league": "USHL",
       "title": "Fargo et Cedar Rapids se partagent la tête, et Tri-City n'a pas dit son dernier mot",
       "anchor": "article-fr-fargo-et-cedar-rapids-se-partagent-la-tete-tri-city-na-pas-dit-son-dernier-mot-2026-12-03"
-    },
-    {
-      "date": "2026-12-03",
-      "date_fr": "3 décembre 2026",
-      "date_courte": "3 déc.",
-      "league": "LNAH",
-      "title": "Treize de suite, puis Rivière-du-Loup a dit assez",
-      "anchor": "article-fr-treize-de-suite-puis-riviere-du-loup-a-dit-assez-2026-12-03"
-    },
-    {
-      "date": "2026-12-03",
-      "date_fr": "3 décembre 2026",
-      "date_courte": "3 déc.",
-      "league": "LRH",
-      "title": "Daveluyville a pris les devants, et Princeville n'est plus seul en haut",
-      "anchor": "article-fr-daveluyville-a-pris-les-devants-princeville-nest-plus-seul-en-haut-2026-12-03"
-    },
-    {
-      "date": "2026-12-03",
-      "date_fr": "3 décembre 2026",
-      "date_courte": "3 déc.",
-      "league": "LHSAAA",
-      "title": "Granby ne ralentit pas — mais Laval vient de lui rappeler que la saison est longue",
-      "anchor": "article-fr-granby-ne-ralentit-pas-laval-lui-rappelle-que-la-saison-est-longue-2026-12-03"
-    },
-    {
-      "date": "2026-12-03",
-      "date_fr": "3 décembre 2026",
-      "date_courte": "3 déc.",
-      "league": "LIIGA",
-      "title": "Un point. C'est tout ce qui sépare Lukko d'Ilves",
-      "anchor": "article-fr-un-point-cest-tout-ce-qui-separe-lukko-dilves-2026-12-03"
     }
   ]
 }
