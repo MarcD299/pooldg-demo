@@ -162,13 +162,14 @@
           "pts": 22
         },
         {
-          "id": 8475167,
-          "name": "Victor Hedman",
-          "team": "TBL",
+          "id": 8482122,
+          "name": "Brock Faber",
+          "team": "MIN",
           "pos": "D",
-          "g": 4,
-          "a": 2,
-          "pts": 6
+          "gp": 11,
+          "g": 2,
+          "a": 5,
+          "pts": 7
         }
       ],
       "goalies": [
@@ -211,16 +212,6 @@
           "pts": 2
         },
         {
-          "id": 8482122,
-          "name": "Brock Faber",
-          "team": "MIN",
-          "pos": "D",
-          "gp": 11,
-          "g": 2,
-          "a": 5,
-          "pts": 7
-        },
-        {
           "id": 8478048,
           "name": "Igor Shesterkin",
           "team": "NYR",
@@ -233,6 +224,15 @@
           "so": 0,
           "gp": 5,
           "pj": 5
+        },
+        {
+          "id": 8475167,
+          "name": "Victor Hedman",
+          "team": "TBL",
+          "pos": "D",
+          "g": 4,
+          "a": 2,
+          "pts": 6
         }
       ],
       "farm": [
@@ -417,8 +417,8 @@
           "pts": null
         }
       ],
-      "sk_pts": 488,
-      "score": 534,
+      "sk_pts": 489,
+      "score": 535,
       "picks": {
         "2027": {
           "regular": [
@@ -4419,15 +4419,6 @@
           "pts": 23
         },
         {
-          "id": 8475810,
-          "name": "Bryan Rust",
-          "team": "PIT",
-          "pos": "R",
-          "g": 3,
-          "a": 2,
-          "pts": 5
-        },
-        {
           "id": 8471214,
           "name": "Alex Ovechkin",
           "team": "WSH",
@@ -4489,6 +4480,16 @@
           "g": 1,
           "a": 4,
           "pts": 5
+        },
+        {
+          "id": 8473419,
+          "name": "Brad Marchand",
+          "team": "FLA",
+          "pos": "L",
+          "gp": 8,
+          "g": 2,
+          "a": 4,
+          "pts": 6
         }
       ],
       "goalies": [
@@ -4521,16 +4522,6 @@
       ],
       "bench": [
         {
-          "id": 8473419,
-          "name": "Brad Marchand",
-          "team": "FLA",
-          "pos": "L",
-          "gp": 8,
-          "g": 2,
-          "a": 4,
-          "pts": 6
-        },
-        {
           "id": 8475171,
           "name": "Oliver Ekman-Larsson",
           "team": "TOR",
@@ -4552,6 +4543,15 @@
           "a": null,
           "g": null,
           "so": 0
+        },
+        {
+          "id": 8475810,
+          "name": "Bryan Rust",
+          "team": "PIT",
+          "pos": "R",
+          "g": 3,
+          "a": 2,
+          "pts": 5
         }
       ],
       "farm": [
@@ -4764,8 +4764,8 @@
           "so": 0
         }
       ],
-      "sk_pts": 359,
-      "score": 418,
+      "sk_pts": 360,
+      "score": 419,
       "picks": {
         "2027": {
           "regular": [
@@ -5717,6 +5717,16 @@
           "g": 0,
           "a": 15,
           "pts": 15
+        },
+        {
+          "id": 8478445,
+          "name": "Mathew Barzal",
+          "team": "NYI",
+          "pos": "A",
+          "gp": 11,
+          "g": 3,
+          "a": 5,
+          "pts": 8
         }
       ],
       "goalies": [
@@ -5748,16 +5758,6 @@
         }
       ],
       "bench": [
-        {
-          "id": 8478445,
-          "name": "Mathew Barzal",
-          "team": "NYI",
-          "pos": "A",
-          "gp": 11,
-          "g": 3,
-          "a": 5,
-          "pts": 8
-        },
         {
           "id": 8477493,
           "name": "Aleksander Barkov",
@@ -6001,8 +6001,8 @@
           "so": 0
         }
       ],
-      "sk_pts": 318,
-      "score": 361,
+      "sk_pts": 326,
+      "score": 369,
       "picks": {
         "2027": {
           "regular": [
