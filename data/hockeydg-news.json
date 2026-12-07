@@ -1,8 +1,48 @@
 {
-  "date": "2026-12-06",
-  "date_fr": "6 décembre 2026",
+  "date": "2026-12-07",
+  "date_fr": "7 décembre 2026",
   "source": "HockeyDG.com",
   "articles": [
+    {
+      "date": "2026-12-06",
+      "date_fr": "6 décembre 2026",
+      "date_courte": "6 déc.",
+      "league": "NHL",
+      "title": "Six matchs sans victoire, et puis le déclic : le Canadien renverse les Panthers 4-2",
+      "anchor": "article-fr-six-matchs-sans-victoire-et-puis-le-declic-le-canadien-renverse-les-panthers-4-2-2026-12-06"
+    },
+    {
+      "date": "2026-12-06",
+      "date_fr": "6 décembre 2026",
+      "date_courte": "6 déc.",
+      "league": "NHL",
+      "title": "Vingt et un matchs d'attente, et puis le 931e : Ovechkin brise sa disette dans un festival de 10-3",
+      "anchor": "article-fr-vingt-et-un-matchs-dattente-et-puis-le-931e-ovechkin-brise-sa-disette-dans-un-festival-de-10-3-2026-12-06"
+    },
+    {
+      "date": "2026-12-06",
+      "date_fr": "6 décembre 2026",
+      "date_courte": "6 déc.",
+      "league": "PWHL",
+      "title": "Trois arénas pleines, une bannière au plafond : la nouvelle PWHL est partie sur les chapeaux de roues",
+      "anchor": "article-fr-trois-arenas-pleines-une-banniere-au-plafond-la-nouvelle-pwhl-est-partie-sur-les-chapeaux-de-roues-2026-12-06"
+    },
+    {
+      "date": "2026-12-06",
+      "date_fr": "6 décembre 2026",
+      "date_courte": "6 déc.",
+      "league": "NCAA",
+      "title": "Vingt-huit secondes du balayage : Wisconsin renverse Michigan en prolongation et fait taire Yost",
+      "anchor": "article-fr-vingt-huit-secondes-du-balayage-wisconsin-renverse-michigan-en-prolongation-et-fait-taire-yost-2026-12-06"
+    },
+    {
+      "date": "2026-12-05",
+      "date_fr": "5 décembre 2026",
+      "date_courte": "5 déc.",
+      "league": "QMJHL",
+      "title": "Espoir en feu : Alexis Joseph, novembre lui appartenait",
+      "anchor": "article-fr-alexis-joseph-sea-dogs-2026-12-05"
+    },
     {
       "date": "2026-12-05",
       "date_fr": "5 décembre 2026",
@@ -10,46 +50,6 @@
       "league": "NHL",
       "title": "Vingt-cinq buts en vingt-neuf matchs : Cutter Gauthier efface Selanne des livres des Ducks",
       "anchor": "article-fr-vingt-cinq-buts-en-vingt-neuf-matchs-cutter-gauthier-efface-selanne-des-livres-des-ducks-2026-12-05"
-    },
-    {
-      "date": "2026-12-05",
-      "date_fr": "5 décembre 2026",
-      "date_courte": "5 déc.",
-      "league": "CANADIENS",
-      "title": "Une frousse pour Suzuki, un premier trio réuni : le Canadien veut freiner la glissade",
-      "anchor": "article-fr-une-frousse-pour-suzuki-un-premier-trio-reuni-le-canadien-veut-freiner-la-glissade-2026-12-05"
-    },
-    {
-      "date": "2026-12-05",
-      "date_fr": "5 décembre 2026",
-      "date_courte": "5 déc.",
-      "league": "PWHL",
-      "title": "Douze équipes, quatre nouvelles, une bannière à lever : la PWHL ouvre sa plus grande saison",
-      "anchor": "article-fr-douze-equipes-quatre-nouvelles-une-banniere-a-lever-la-pwhl-ouvre-sa-plus-grande-saison-2026-12-05"
-    },
-    {
-      "date": "2026-12-05",
-      "date_fr": "5 décembre 2026",
-      "date_courte": "5 déc.",
-      "league": "NCAA",
-      "title": "La meilleure défense du pays a tenu : Wisconsin, no 1, refroidit Michigan, no 2, 3-1",
-      "anchor": "article-fr-la-meilleure-defense-du-pays-a-tenu-wisconsin-no-1-refroidit-michigan-no-2-3-1-2026-12-05"
-    },
-    {
-      "date": "2026-12-05",
-      "date_fr": "5 décembre 2026",
-      "date_courte": "5 déc.",
-      "league": "IIHF",
-      "title": "La Suède dévoile ses 25 pour défendre son or — sans ses trois joyaux de la LNH",
-      "anchor": "article-fr-la-suede-devoile-ses-25-pour-defendre-son-or-sans-ses-trois-joyaux-de-la-lnh-2026-12-05"
-    },
-    {
-      "date": "2026-12-04",
-      "date_fr": "4 décembre 2026",
-      "date_courte": "4 déc.",
-      "league": "NHL",
-      "title": "Nino Niederreiter de retour à Nashville",
-      "anchor": "article-fr-nino-niederreiter-de-retour-a-nashville-2026-12-04"
     }
   ]
 }
