@@ -1,8 +1,32 @@
 {
-  "date": "2026-12-07",
-  "date_fr": "7 décembre 2026",
+  "date": "2026-12-08",
+  "date_fr": "8 décembre 2026",
   "source": "HockeyDG.com",
   "articles": [
+    {
+      "date": "2026-12-07",
+      "date_fr": "7 décembre 2026",
+      "date_courte": "7 déc.",
+      "league": "NHL",
+      "title": "Trente-neuf secondes ont suffi : le Canadien laisse filer deux points contre Ottawa, malgré le 500e de Suzuki",
+      "anchor": "article-fr-trente-neuf-secondes-ont-suffi-le-canadien-laisse-filer-deux-points-contre-ottawa-malgre-le-500e-de-suzuki-2026-12-07"
+    },
+    {
+      "date": "2026-12-07",
+      "date_fr": "7 décembre 2026",
+      "date_courte": "7 déc.",
+      "league": "PWHL",
+      "title": "Une première pour l'histoire, décidée en prolongation : Vegas a raison de Detroit 5-4",
+      "anchor": "article-fr-une-premiere-pour-l-histoire-decidee-en-prolongation-vegas-a-raison-de-detroit-5-4-2026-12-07"
+    },
+    {
+      "date": "2026-12-07",
+      "date_fr": "7 décembre 2026",
+      "date_courte": "7 déc.",
+      "league": "SHL",
+      "title": "Un gardien qui marque, une première en dix-huit ans : la soirée d'Emil Larmi",
+      "anchor": "article-fr-un-gardien-qui-marque-une-premiere-en-dix-huit-ans-la-soiree-d-emil-larmi-2026-12-07"
+    },
     {
       "date": "2026-12-06",
       "date_fr": "6 décembre 2026",
@@ -26,30 +50,6 @@
       "league": "PWHL",
       "title": "Trois arénas pleines, une bannière au plafond : la nouvelle PWHL est partie sur les chapeaux de roues",
       "anchor": "article-fr-trois-arenas-pleines-une-banniere-au-plafond-la-nouvelle-pwhl-est-partie-sur-les-chapeaux-de-roues-2026-12-06"
-    },
-    {
-      "date": "2026-12-06",
-      "date_fr": "6 décembre 2026",
-      "date_courte": "6 déc.",
-      "league": "NCAA",
-      "title": "Vingt-huit secondes du balayage : Wisconsin renverse Michigan en prolongation et fait taire Yost",
-      "anchor": "article-fr-vingt-huit-secondes-du-balayage-wisconsin-renverse-michigan-en-prolongation-et-fait-taire-yost-2026-12-06"
-    },
-    {
-      "date": "2026-12-05",
-      "date_fr": "5 décembre 2026",
-      "date_courte": "5 déc.",
-      "league": "QMJHL",
-      "title": "Espoir en feu : Alexis Joseph, novembre lui appartenait",
-      "anchor": "article-fr-alexis-joseph-sea-dogs-2026-12-05"
-    },
-    {
-      "date": "2026-12-05",
-      "date_fr": "5 décembre 2026",
-      "date_courte": "5 déc.",
-      "league": "NHL",
-      "title": "Vingt-cinq buts en vingt-neuf matchs : Cutter Gauthier efface Selanne des livres des Ducks",
-      "anchor": "article-fr-vingt-cinq-buts-en-vingt-neuf-matchs-cutter-gauthier-efface-selanne-des-livres-des-ducks-2026-12-05"
     }
   ]
 }

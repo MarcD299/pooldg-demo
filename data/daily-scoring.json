@@ -1,140 +1,246 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "games": [
     {
-      "id": 2026020476,
-      "match": "Sharks 2-3-",
-      "away": "Sharks",
-      "home": "Penguins",
-      "score": "2-3"
-    },
-    {
-      "id": 2026020477,
-      "match": "Predators 4-5-",
-      "away": "Predators",
-      "home": "Blues",
-      "score": "4-5"
-    },
-    {
-      "id": 2026020478,
-      "match": "Senators 2-1-",
-      "away": "Senators",
-      "home": "Canadiens",
+      "id": 2026020482,
+      "match": "Avalanche 2-1-",
+      "away": "Avalanche",
+      "home": "Islanders",
       "score": "2-1"
     },
     {
-      "id": 2026020479,
-      "match": "Oilers 4-2-",
-      "away": "Oilers",
-      "home": "Blackhawks",
+      "id": 2026020483,
+      "match": "Blue Jackets 3-2-",
+      "away": "Blue Jackets",
+      "home": "Lightning",
+      "score": "3-2"
+    },
+    {
+      "id": 2026020484,
+      "match": "Devils 9-2-",
+      "away": "Devils",
+      "home": "Rangers",
+      "score": "9-2"
+    },
+    {
+      "id": 2026020485,
+      "match": "Capitals 4-2-",
+      "away": "Capitals",
+      "home": "Canucks",
       "score": "4-2"
-    },
-    {
-      "id": 2026020480,
-      "match": "Jets 3-4-",
-      "away": "Jets",
-      "home": "Ducks",
-      "score": "3-4"
-    },
-    {
-      "id": 2026020481,
-      "match": "Sabres 3-5-",
-      "away": "Sabres",
-      "home": "Kraken",
-      "score": "3-5"
     }
   ],
   "rule": "1 pt par point de patineur; 2 pts par victoire de gardien (DP = 0 pt, règle démo).",
   "poolers": [
     {
-      "name": "FLORIDE",
-      "pts": 11,
+      "name": "COLORADO",
+      "pts": 9,
       "details": [
         {
-          "player": "Connor McDavid",
-          "team": "EDM",
+          "player": "Alex Tuch",
+          "team": "WSH",
           "pts": 2,
           "g": 0,
           "a": 2
         },
         {
-          "player": "Filip Forsberg",
-          "team": "NSH",
-          "pts": 4,
-          "g": 0,
-          "a": 4
+          "player": "Charlie Coyle",
+          "team": "CBJ",
+          "pts": 1,
+          "g": 1,
+          "a": 0
         },
         {
-          "player": "Roman Josi",
-          "team": "NSH",
+          "player": "Nazem Kadri",
+          "team": "COL",
+          "pts": 1,
+          "g": 1,
+          "a": 0
+        },
+        {
+          "player": "Luke Hughes",
+          "team": "NJD",
           "pts": 3,
           "g": 2,
           "a": 1
         },
         {
-          "player": "Erik Karlsson",
-          "team": "PIT",
+          "player": "Logan Thompson",
+          "team": "WSH",
           "pts": 2,
           "g": 0,
-          "a": 2
+          "a": 0
         }
       ]
     },
     {
-      "name": "MONTREAL",
+      "name": "OTTAWA",
+      "pts": 8,
+      "details": [
+        {
+          "player": "Jake Guentzel",
+          "team": "TBL",
+          "pts": 1,
+          "g": 0,
+          "a": 1
+        },
+        {
+          "player": "J.T. Miller",
+          "team": "NYR",
+          "pts": 1,
+          "g": 1,
+          "a": 0
+        },
+        {
+          "player": "Timo Meier",
+          "team": "NJD",
+          "pts": 2,
+          "g": 1,
+          "a": 1
+        },
+        {
+          "player": "Adam Fox",
+          "team": "NYR",
+          "pts": 1,
+          "g": 0,
+          "a": 1
+        },
+        {
+          "player": "Cale Makar",
+          "team": "COL",
+          "pts": 1,
+          "g": 0,
+          "a": 1
+        },
+        {
+          "player": "Connor Hellebuyck",
+          "team": "NJD",
+          "pts": 2,
+          "g": 0,
+          "a": 0
+        }
+      ]
+    },
+    {
+      "name": "MINNESOTA",
       "pts": 6,
       "details": [
         {
-          "player": "Macklin Celebrini",
-          "team": "SJS",
+          "player": "Nico Hischier",
+          "team": "NJD",
+          "pts": 5,
+          "g": 2,
+          "a": 3
+        },
+        {
+          "player": "Zach Werenski",
+          "team": "CBJ",
+          "pts": 1,
+          "g": 1,
+          "a": 0
+        }
+      ]
+    },
+    {
+      "name": "CAROLINE",
+      "pts": 5,
+      "details": [
+        {
+          "player": "Jack Hughes",
+          "team": "NJD",
           "pts": 2,
           "g": 0,
           "a": 2
         },
         {
-          "player": "Ryan O'Reilly",
-          "team": "NSH",
+          "player": "Marco Rossi",
+          "team": "VAN",
           "pts": 2,
           "g": 0,
           "a": 2
         },
         {
-          "player": "Mackie Samoskevich",
-          "team": "SEA",
+          "player": "Filip Hronek",
+          "team": "VAN",
+          "pts": 1,
+          "g": 1,
+          "a": 0
+        }
+      ]
+    },
+    {
+      "name": "DALLAS",
+      "pts": 2,
+      "details": [
+        {
+          "player": "Aliaksei Protas",
+          "team": "WSH",
           "pts": 1,
           "g": 0,
           "a": 1
         },
         {
-          "player": "Ryker Evans",
-          "team": "SEA",
+          "player": "Andrei Vasilevskiy",
+          "team": "TBL",
           "pts": 1,
           "g": 0,
-          "a": 1
+          "a": 0
         }
       ]
     },
     {
       "name": "UTAH",
-      "pts": 6,
+      "pts": 2,
       "details": [
         {
-          "player": "Leon Draisaitl",
-          "team": "EDM",
-          "pts": 3,
-          "g": 1,
-          "a": 2
-        },
-        {
-          "player": "Robert Thomas",
-          "team": "STL",
-          "pts": 2,
+          "player": "Brock Boeser",
+          "team": "VAN",
+          "pts": 1,
           "g": 0,
-          "a": 2
+          "a": 1
         },
         {
-          "player": "Olen Zellweger",
-          "team": "BUF",
+          "player": "Tony DeAngelo",
+          "team": "NYI",
+          "pts": 1,
+          "g": 0,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "name": "FLORIDE",
+      "pts": 1,
+      "details": [
+        {
+          "player": "Mika Zibanejad",
+          "team": "NYR",
+          "pts": 1,
+          "g": 0,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "name": "MONTREAL",
+      "pts": 1,
+      "details": [
+        {
+          "player": "Ilya Sorokin",
+          "team": "NYI",
+          "pts": 1,
+          "g": 0,
+          "a": 0
+        }
+      ]
+    },
+    {
+      "name": "TORONTO",
+      "pts": 1,
+      "details": [
+        {
+          "player": "Matthew Knies",
+          "team": "CBJ",
           "pts": 1,
           "g": 0,
           "a": 1
@@ -143,149 +249,16 @@
     },
     {
       "name": "VEGAS",
-      "pts": 6,
-      "details": [
-        {
-          "player": "Nick Suzuki",
-          "team": "MTL",
-          "pts": 1,
-          "g": 1,
-          "a": 0
-        },
-        {
-          "player": "Sidney Crosby",
-          "team": "PIT",
-          "pts": 2,
-          "g": 2,
-          "a": 0
-        },
-        {
-          "player": "Brandon Montour",
-          "team": "SEA",
-          "pts": 3,
-          "g": 2,
-          "a": 1
-        }
-      ]
-    },
-    {
-      "name": "OTTAWA",
-      "pts": 5,
-      "details": [
-        {
-          "player": "Tim Stützle",
-          "team": "OTT",
-          "pts": 1,
-          "g": 0,
-          "a": 1
-        },
-        {
-          "player": "Mark Scheifele",
-          "team": "WPG",
-          "pts": 1,
-          "g": 0,
-          "a": 1
-        },
-        {
-          "player": "Cutter Gauthier",
-          "team": "ANA",
-          "pts": 2,
-          "g": 0,
-          "a": 2
-        },
-        {
-          "player": "Mason McTavish",
-          "team": "STL",
-          "pts": 1,
-          "g": 0,
-          "a": 1
-        }
-      ]
-    },
-    {
-      "name": "TORONTO",
-      "pts": 4,
-      "details": [
-        {
-          "player": "Steven Stamkos",
-          "team": "NSH",
-          "pts": 1,
-          "g": 1,
-          "a": 0
-        },
-        {
-          "player": "Dylan Cozens",
-          "team": "OTT",
-          "pts": 1,
-          "g": 1,
-          "a": 0
-        },
-        {
-          "player": "Jackson LaCombe",
-          "team": "ANA",
-          "pts": 1,
-          "g": 1,
-          "a": 0
-        },
-        {
-          "player": "Dmitry Orlov",
-          "team": "SJS",
-          "pts": 1,
-          "g": 0,
-          "a": 1
-        }
-      ]
-    },
-    {
-      "name": "DALLAS",
-      "pts": 3,
-      "details": [
-        {
-          "player": "Evgeni Malkin",
-          "team": "PIT",
-          "pts": 2,
-          "g": 0,
-          "a": 2
-        },
-        {
-          "player": "Mikael Granlund",
-          "team": "ANA",
-          "pts": 1,
-          "g": 0,
-          "a": 1
-        }
-      ]
-    },
-    {
-      "name": "COLORADO",
-      "pts": 2,
-      "details": [
-        {
-          "player": "Mattias Ekholm",
-          "team": "EDM",
-          "pts": 2,
-          "g": 1,
-          "a": 1
-        }
-      ]
-    },
-    {
-      "name": "CAROLINE",
       "pts": 1,
       "details": [
         {
-          "player": "Evan Bouchard",
-          "team": "EDM",
+          "player": "Gabriel Landeskog",
+          "team": "COL",
           "pts": 1,
           "g": 0,
           "a": 1
         }
       ]
-    },
-    {
-      "name": "MINNESOTA",
-      "pts": 0,
-      "details": []
     }
   ]
 }
