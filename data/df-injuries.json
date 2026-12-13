@@ -1,7 +1,7 @@
 {
-  "collected": "2026-12-12",
+  "collected": "2026-12-13",
   "source": "Daily Faceoff",
-  "source_detail": "Collecte quotidienne goalies-lineups, 2026-12-11 05:26 HE, groupe injured_reserve (31 equipes couvertes) + 3 entrees du 2026-12-11 pour les equipes non couvertes (VGK)",
+  "source_detail": "Collecte quotidienne goalies-lineups, 2026-12-12 05:26 HE, groupe injured_reserve (28 equipes couvertes) + 14 entrees du 2026-12-12 pour les equipes non couvertes (CGY, NYI, PHI, SJS)",
   "players": [
     {
       "name": "Tim Washe",
@@ -64,30 +64,6 @@
       "details": "Ostlund (undisclosed) is expected to miss at least a month."
     },
     {
-      "name": "Kevin Bahl",
-      "team": "CGY",
-      "status": "ir",
-      "details": "Bahl (Achilles) has been placed on IR and will have season-ending surgery."
-    },
-    {
-      "name": "Jonathan Huberdeau",
-      "team": "CGY",
-      "status": "ir",
-      "details": "Huberdeau (undisclosed) is considered week-to-week with a new injury."
-    },
-    {
-      "name": "Brennan Othmann",
-      "team": "CGY",
-      "status": "dtd",
-      "details": "Othmann (undisclosed) is out vs. New York on Saturday and is considered day-to-day."
-    },
-    {
-      "name": "Brayden Pachal",
-      "team": "CGY",
-      "status": "dtd",
-      "details": "Pachal (illness) missed practice on Monday."
-    },
-    {
       "name": "Nikolaj Ehlers",
       "team": "CAR",
       "status": "dtd",
@@ -109,7 +85,7 @@
       "name": "Patrick Kane",
       "team": "CHI",
       "status": "out",
-      "details": "Kane (lower-body) will not travel on Chicago's upcoming road trip."
+      "details": "Kane (lower-body) has a chance to return on Saturday vs. Utah."
     },
     {
       "name": "Josh Manson",
@@ -121,7 +97,7 @@
       "name": "Nathan MacKinnon",
       "team": "COL",
       "status": "ir",
-      "details": "MacKinnon (lower-body) is expected to be out for 12 weeks."
+      "details": "Mackinnon (lower-body) is practicing in a non-contact jersey on Friday."
     },
     {
       "name": "Mackenzie Blackwood",
@@ -151,7 +127,7 @@
       "name": "Lian Bichsel",
       "team": "DAL",
       "status": "ir",
-      "details": "The Stars have placed Lian Bichsel (lower-body) on IR."
+      "details": "Bichsel (lower-body) has a chance to return around Christmas."
     },
     {
       "name": "Radek Faksa",
@@ -226,16 +202,16 @@
       "details": "Gustafsson (hand) has been placed on IR and will be out for the 2-4 weeks."
     },
     {
+      "name": "Quinton Byfield",
+      "team": "LAK",
+      "status": "dtd",
+      "details": "Byfield (undisclosed) will not play Friday in San Jose."
+    },
+    {
       "name": "Olli Maatta",
       "team": "MIN",
       "status": "ir",
-      "details": "Maatta (upper-body) will travel on Minnesota's upcoming road trip."
-    },
-    {
-      "name": "Danila Yurov",
-      "team": "MIN",
-      "status": "ir",
-      "details": "Yurov (upper-body) is hopeful to return over the weekend."
+      "details": "Maatta (upper-body) has been activated from IR."
     },
     {
       "name": "Yakov Trenin",
@@ -248,6 +224,12 @@
       "team": "MIN",
       "status": "dtd",
       "details": "Brodin (lower-body) is out vs. Columbus on Thursday."
+    },
+    {
+      "name": "Nick Foligno",
+      "team": "MIN",
+      "status": "dtd",
+      "details": "Foligno (personal) will be out vs. Winnipeg on Saturday."
     },
     {
       "name": "Chris Kreider",
@@ -265,7 +247,7 @@
       "name": "Ivan Demidov",
       "team": "MTL",
       "status": "dtd",
-      "details": "Demidov's (undisclosed) return on Thursday vs. Anaheim is up in the air."
+      "details": "Demidov (undisclosed) will remain out vs. Columbus on Saturday."
     },
     {
       "name": "David Reinbacher",
@@ -286,22 +268,10 @@
       "details": "Kovacevic (ankle sprain) is expected to miss the next 4-6 weeks."
     },
     {
-      "name": "Anthony Mantha",
-      "team": "NJD",
-      "status": "ir",
-      "details": "Mantha had surgery on Monday to repair a fracture in his throat and is expected out for a month."
-    },
-    {
       "name": "Jesper Bratt",
       "team": "NJD",
       "status": "ir",
-      "details": "Bratt (facial injury) has been placed on IR retroactive to December 1st."
-    },
-    {
-      "name": "Amadeus Lombardi",
-      "team": "NJD",
-      "status": "ir",
-      "details": "Lombardi (concussion) is out vs. Nashville on Saturday."
+      "details": "Bratt (upper-body) returned to practice on Friday."
     },
     {
       "name": "Brett Pesce",
@@ -319,37 +289,7 @@
       "name": "Evan Rodrigues",
       "team": "NJD",
       "status": "dtd",
-      "details": "Rodrigues (illness) will be out vs. Detroit on Wednesday."
-    },
-    {
-      "name": "Alexander Romanov",
-      "team": "NYI",
-      "status": "ir",
-      "details": "Romanov will undergo surgery to repair an ACL tear and miss 6-8 months."
-    },
-    {
-      "name": "Kyle Palmieri",
-      "team": "NYI",
-      "status": "ir",
-      "details": "Palmieri (torn ACL and meniscus) is expected to miss the 6-8 months and the remainder of the 2026-27 season."
-    },
-    {
-      "name": "Ryan Pulock",
-      "team": "NYI",
-      "status": "out",
-      "details": "Pulock (shoulder) was a full participant in Sunday's practice but will not play on Monday."
-    },
-    {
-      "name": "Anthony Duclair",
-      "team": "NYI",
-      "status": "out",
-      "details": "Duclair will be out for the next 4-6 weeks with a lower-body injury."
-    },
-    {
-      "name": "Logan Stanley",
-      "team": "NYI",
-      "status": "out",
-      "details": "Stanley (personal) returned to New York's practice on Wednesday."
+      "details": "Rodrigues (lower-body) will remain out vs. Boston on Saturday and is considered day-to-day."
     },
     {
       "name": "Igor Shesterkin",
@@ -406,24 +346,6 @@
       "details": "Foegele is out indefinitely with a fractured jaw."
     },
     {
-      "name": "Nikita Grebenkin",
-      "team": "PHI",
-      "status": "ir",
-      "details": "Grebenkin (upper-body) has been placed on injured reserve."
-    },
-    {
-      "name": "Dan Vladar",
-      "team": "PHI",
-      "status": "ir",
-      "details": "Vladar (lower-body) is out for the next 3-4 weeks."
-    },
-    {
-      "name": "Porter Martone",
-      "team": "PHI",
-      "status": "dtd",
-      "details": "Martone (illness) has a chance to return vs. Calgary on Friday."
-    },
-    {
       "name": "Ryan Graves",
       "team": "PIT",
       "status": "ir",
@@ -442,16 +364,10 @@
       "details": "Soderblom (upper-body) returned to practice in a non-contact jersey on Friday."
     },
     {
-      "name": "Igor Chernyshov",
-      "team": "SJS",
-      "status": "ir",
-      "details": "Chernyshov (upper-body) is considered week-to-week."
-    },
-    {
-      "name": "Quentin Musty",
-      "team": "SJS",
-      "status": "ir",
-      "details": "Musty (upper-body) is expected to be out long-term."
+      "name": "Trevor van Riemsdyk",
+      "team": "PIT",
+      "status": "dtd",
+      "details": "van Reimsdyk (upper-body) missed practice on Friday and is considered day-to-day."
     },
     {
       "name": "Jared McCann",
@@ -487,7 +403,7 @@
       "name": "Robert Thomas",
       "team": "STL",
       "status": "dtd",
-      "details": "Thomas left Thursday’s game vs. Utah with a lower-body injury and will not return."
+      "details": "Thomas (lower-body) is considered day-to-day."
     },
     {
       "name": "Brandon Hagel",
@@ -517,13 +433,13 @@
       "name": "Nikita Kucherov",
       "team": "TBL",
       "status": "dtd",
-      "details": "Kucherov (undisclosed)  is out vs. Montreal on Wednesday."
+      "details": "Kucherov (upper-body) returned to practice on Friday but did not take part in line rushes."
     },
     {
       "name": "Anthony Cirelli",
       "team": "TBL",
       "status": "dtd",
-      "details": "Cirelli (undisclosed) will not play Wednesday in Montreal."
+      "details": "Cirelli (undisclosed) was a full participant in practice on Friday."
     },
     {
       "name": "Sam O'Reilly",
@@ -565,13 +481,13 @@
       "name": "Gavin McKenna",
       "team": "TOR",
       "status": "ir",
-      "details": "McKenna (upper-body) has been placed on IR retroactive to December 3rd."
+      "details": "McKenna (upper-body) has been activated from IR."
     },
     {
       "name": "Oliver Ekman-Larsson",
       "team": "TOR",
       "status": "dtd",
-      "details": "Ekman-Larsson is day-to-day with an upper-body injury."
+      "details": "Ekman-Larsson (upper-body) returned to practice in a non-contact jersey on Friday."
     },
     {
       "name": "Michael Carcone",
@@ -616,6 +532,12 @@
       "details": "DeBrusk (lower-body) is out vs. Dallas on Saturday."
     },
     {
+      "name": "Tomas Hertl",
+      "team": "VGK",
+      "status": "dtd",
+      "details": "Hertl (upper-body) left Thursday's game vs. Ottawa and did not return."
+    },
+    {
       "name": "Jakob Chychrun",
       "team": "WSH",
       "status": "ir",
@@ -625,7 +547,7 @@
       "name": "Jordan Kyrou",
       "team": "WSH",
       "status": "out",
-      "details": "Kyrou (upper-body) has been placed on IR."
+      "details": "Kyrou (upper-body) returned to practice in a full-contact jersey on Friday."
     },
     {
       "name": "Nick Bjugstad",
@@ -643,25 +565,91 @@
       "name": "Alex Iafallo",
       "team": "WPG",
       "status": "dtd",
-      "details": "Iafallo (undisclosed) will not play Tuesday vs. the Flyers."
+      "details": "Iafallo (lower-body) was a full participant in Friday's practice."
     },
     {
-      "name": "Noah Hanifin",
-      "team": "VGK",
+      "name": "Kevin Bahl",
+      "team": "CGY",
       "status": "ir",
-      "details": "Hanifin (undisclosed) is expected to return vs. Montreal on Tuesday."
+      "details": "Bahl (Achilles) has been placed on IR and will have season-ending surgery."
     },
     {
-      "name": "Mark Stone",
-      "team": "VGK",
-      "status": "dtd",
-      "details": "Stone (upper-body) practiced in a non-contact jersey on Friday."
+      "name": "Jonathan Huberdeau",
+      "team": "CGY",
+      "status": "ir",
+      "details": "Huberdeau (undisclosed) is considered week-to-week with a new injury."
     },
     {
-      "name": "Nic Dowd",
-      "team": "VGK",
+      "name": "Brennan Othmann",
+      "team": "CGY",
       "status": "dtd",
-      "details": "Dowd (lower-body) is out vs. Winnipeg on Saturday and considered day-to-day."
+      "details": "Othmann (undisclosed) is out vs. New York on Saturday and is considered day-to-day."
+    },
+    {
+      "name": "Brayden Pachal",
+      "team": "CGY",
+      "status": "dtd",
+      "details": "Pachal (illness) missed practice on Monday."
+    },
+    {
+      "name": "Alexander Romanov",
+      "team": "NYI",
+      "status": "ir",
+      "details": "Romanov will undergo surgery to repair an ACL tear and miss 6-8 months."
+    },
+    {
+      "name": "Kyle Palmieri",
+      "team": "NYI",
+      "status": "ir",
+      "details": "Palmieri (torn ACL and meniscus) is expected to miss the 6-8 months and the remainder of the 2026-27 season."
+    },
+    {
+      "name": "Ryan Pulock",
+      "team": "NYI",
+      "status": "out",
+      "details": "Pulock (shoulder) was a full participant in Sunday's practice but will not play on Monday."
+    },
+    {
+      "name": "Anthony Duclair",
+      "team": "NYI",
+      "status": "out",
+      "details": "Duclair will be out for the next 4-6 weeks with a lower-body injury."
+    },
+    {
+      "name": "Logan Stanley",
+      "team": "NYI",
+      "status": "out",
+      "details": "Stanley (personal) returned to New York's practice on Wednesday."
+    },
+    {
+      "name": "Nikita Grebenkin",
+      "team": "PHI",
+      "status": "ir",
+      "details": "Grebenkin (upper-body) has been placed on injured reserve."
+    },
+    {
+      "name": "Dan Vladar",
+      "team": "PHI",
+      "status": "ir",
+      "details": "Vladar (lower-body) is out for the next 3-4 weeks."
+    },
+    {
+      "name": "Porter Martone",
+      "team": "PHI",
+      "status": "dtd",
+      "details": "Martone (illness) has a chance to return vs. Calgary on Friday."
+    },
+    {
+      "name": "Igor Chernyshov",
+      "team": "SJS",
+      "status": "ir",
+      "details": "Chernyshov (upper-body) is considered week-to-week."
+    },
+    {
+      "name": "Quentin Musty",
+      "team": "SJS",
+      "status": "ir",
+      "details": "Musty (upper-body) is expected to be out long-term."
     }
   ]
 }
