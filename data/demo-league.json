@@ -5656,15 +5656,6 @@
           "pts": 16
         },
         {
-          "id": 8475692,
-          "name": "Mats Zuccarello",
-          "team": "LAK",
-          "pos": "R",
-          "g": 5,
-          "a": 3,
-          "pts": 8
-        },
-        {
           "id": 8477495,
           "name": "Seth Jones",
           "team": "FLA",
@@ -5727,6 +5718,16 @@
           "g": 3,
           "a": 6,
           "pts": 9
+        },
+        {
+          "id": 8477493,
+          "name": "Aleksander Barkov",
+          "team": "FLA",
+          "pos": "C",
+          "gp": 11,
+          "g": 3,
+          "a": 6,
+          "pts": 9
         }
       ],
       "goalies": [
@@ -5759,16 +5760,6 @@
       ],
       "bench": [
         {
-          "id": 8477493,
-          "name": "Aleksander Barkov",
-          "team": "FLA",
-          "pos": "C",
-          "gp": 11,
-          "g": 3,
-          "a": 6,
-          "pts": 9
-        },
-        {
           "id": 8470613,
           "name": "Brent Burns",
           "team": "COL",
@@ -5791,6 +5782,15 @@
           "g": 0,
           "so": 0,
           "pj": 5
+        },
+        {
+          "id": 8475692,
+          "name": "Mats Zuccarello",
+          "team": "LAK",
+          "pos": "R",
+          "g": 5,
+          "a": 3,
+          "pts": 8
         }
       ],
       "farm": [
@@ -6001,8 +6001,8 @@
           "so": 1
         }
       ],
-      "sk_pts": 351,
-      "score": 397,
+      "sk_pts": 352,
+      "score": 398,
       "picks": {
         "2027": {
           "regular": [
