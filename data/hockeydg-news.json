@@ -1,55 +1,55 @@
 {
-  "date": "2026-12-14",
-  "date_fr": "14 décembre 2026",
+  "date": "2026-12-15",
+  "date_fr": "15 décembre 2026",
   "source": "HockeyDG.com",
   "articles": [
     {
-      "date": "2026-12-10",
-      "date_fr": "10 décembre 2026",
-      "date_courte": "10 déc.",
+      "date": "2026-12-14",
+      "date_fr": "14 décembre 2026",
+      "date_courte": "14 déc.",
       "league": "NHL",
-      "title": "Trente matchs d'attente, vingt minutes de glace : Edvinsson est de retour, mais les Devils ne pardonnent pas",
-      "anchor": "article-fr-trente-matchs-d-attente-vingt-minutes-de-glace-edvinsson-est-de-retour-mais-les-devils-ne-pardonnent-pas-2026-12-10"
+      "title": "Point retrouve son tir, Carlsson tranche à Toronto : le dimanche des réveils",
+      "anchor": "article-fr-point-retrouve-son-tir-carlsson-tranche-a-toronto-le-dimanche-des-reveils-2026-12-14"
     },
     {
-      "date": "2026-12-10",
-      "date_fr": "10 décembre 2026",
-      "date_courte": "10 déc.",
-      "league": "NHL",
-      "title": "Pastrnak de retour à l'infirmerie, Oettinger intraitable, Stenberg entre dans l'histoire",
-      "anchor": "article-fr-pastrnak-de-retour-a-l-infirmerie-oettinger-intraitable-stenberg-entre-dans-l-histoire-2026-12-10"
+      "date": "2026-12-14",
+      "date_fr": "14 décembre 2026",
+      "date_courte": "14 déc.",
+      "league": "IIHF",
+      "title": "Le camp junior du Canada s'ouvre à Calgary, sans Brady Martin pour l'instant",
+      "anchor": "article-fr-le-camp-junior-du-canada-s-ouvre-a-calgary-sans-brady-martin-pour-l-instant-2026-12-14"
     },
     {
-      "date": "2026-12-10",
-      "date_fr": "10 décembre 2026",
-      "date_courte": "10 déc.",
+      "date": "2026-12-14",
+      "date_fr": "14 décembre 2026",
+      "date_courte": "14 déc.",
       "league": "PWHL",
-      "title": "Quatre points et un record : Danielle Serdachny lance enfin le Torrent",
-      "anchor": "article-fr-quatre-points-et-un-record-danielle-serdachny-lance-enfin-le-torrent-2026-12-10"
+      "title": "Watts rejoint Poulin au sommet : un record qui se joue pendant que la capitaine se soigne",
+      "anchor": "article-fr-watts-rejoint-poulin-au-sommet-un-record-qui-se-joue-pendant-que-la-capitaine-se-soigne-2026-12-14"
     },
     {
-      "date": "2026-12-10",
-      "date_fr": "10 décembre 2026",
-      "date_courte": "10 déc.",
-      "league": "AHL",
-      "title": "Quatrième défaite de suite pour le Rocket, mais Owen Protz a son premier but",
-      "anchor": "article-fr-quatrieme-defaite-de-suite-pour-le-rocket-mais-owen-protz-a-son-premier-but-2026-12-10"
+      "date": "2026-12-14",
+      "date_fr": "14 décembre 2026",
+      "date_courte": "14 déc.",
+      "league": "NCAA",
+      "title": "Mené 3-1, Dartmouth renverse tout en une période",
+      "anchor": "article-fr-mene-3-1-dartmouth-renverse-tout-en-une-periode-2026-12-14"
     },
     {
-      "date": "2026-12-09",
-      "date_fr": "9 décembre 2026",
-      "date_courte": "9 déc.",
-      "league": "PWHL",
-      "title": "Un coup dur pour Toronto : Renata Fast écartée pour longtemps",
-      "anchor": "article-fr-un-coup-dur-pour-toronto-renata-fast-ecartee-pour-longtemps-2026-12-09"
-    },
-    {
-      "date": "2026-12-09",
-      "date_fr": "9 décembre 2026",
-      "date_courte": "9 déc.",
+      "date": "2026-12-13",
+      "date_fr": "13 décembre 2026",
+      "date_courte": "13 déc.",
       "league": "NHL",
-      "title": "Une 33e équipe dans le viseur : la LNH s'apprête à créer son comité d'expansion",
-      "anchor": "article-fr-une-33e-equipe-dans-le-viseur-la-lnh-sapprete-a-creer-son-comite-dexpansion-2026-12-09"
+      "title": "Caufield débloque, Hutson distribue : le Canadien respire enfin à Columbus",
+      "anchor": "article-fr-caufield-debloque-hutson-distribue-le-canadien-respire-enfin-a-columbus-2026-12-13"
+    },
+    {
+      "date": "2026-12-13",
+      "date_fr": "13 décembre 2026",
+      "date_courte": "13 déc.",
+      "league": "PWHL",
+      "title": "Deux matchs, zéro but accordé : Desbiens et la Victoire écrivent une première",
+      "anchor": "article-fr-deux-matchs-zero-but-accorde-desbiens-et-la-victoire-ecrivent-une-premiere-2026-12-13"
     }
   ]
 }
