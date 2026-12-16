@@ -1,8 +1,20 @@
 {
-  "collected": "2026-12-15",
+  "collected": "2026-12-16",
   "source": "Daily Faceoff",
-  "source_detail": "Collecte quotidienne goalies-lineups, 2026-12-14 05:26 HE, groupe injured_reserve (28 equipes couvertes) + 7 entrees du 2026-12-14 pour les equipes non couvertes (ANA, CAR, CHI, VGK)",
+  "source_detail": "Collecte quotidienne goalies-lineups, 2026-12-15 05:26 HE, groupe injured_reserve (27 equipes couvertes) + 12 entrees du 2026-12-15 pour les equipes non couvertes (CAR, CHI, EDM, MTL, OTT)",
   "players": [
+    {
+      "name": "Tim Washe",
+      "team": "ANA",
+      "status": "ir",
+      "details": "Washe (hamstring/laceration) has been placed on IR."
+    },
+    {
+      "name": "Troy Terry",
+      "team": "ANA",
+      "status": "out",
+      "details": "Terry is out week-to-week with a lower-body injury."
+    },
     {
       "name": "Elias Lindholm",
       "team": "BOS",
@@ -55,7 +67,7 @@
       "name": "Jonathan Huberdeau",
       "team": "CGY",
       "status": "ir",
-      "details": "Huberdeau (undisclosed) is considered week-to-week with a new injury."
+      "details": "Huberdeau (hip) looks likely to make his season debut on Tuesday in Buffalo."
     },
     {
       "name": "Brennan Othmann",
@@ -86,12 +98,6 @@
       "team": "COL",
       "status": "out",
       "details": "Blackwood (lower-body) is expected to miss at least a week."
-    },
-    {
-      "name": "Brock Nelson",
-      "team": "COL",
-      "status": "dtd",
-      "details": "Nelson (upper-body) left Saturday’s game vs. Washington and did not return."
     },
     {
       "name": "Mathieu Olivier",
@@ -148,36 +154,6 @@
       "details": "Gibson will start in Boston on Saturday."
     },
     {
-      "name": "Simon Edvinsson",
-      "team": "DET",
-      "status": "dtd",
-      "details": "Edvinsson (maintenance) will not play on Saturday."
-    },
-    {
-      "name": "Alec Regula",
-      "team": "EDM",
-      "status": "ir",
-      "details": "Regula (undisclosed) has been placed on LTIR."
-    },
-    {
-      "name": "Frederik Andersen",
-      "team": "EDM",
-      "status": "ir",
-      "details": "Andersen (undisclosed) is expected to be out until December."
-    },
-    {
-      "name": "Zach Hyman",
-      "team": "EDM",
-      "status": "dtd",
-      "details": "Hyman (concussion) has been placed on IR."
-    },
-    {
-      "name": "Filip Hallander",
-      "team": "EDM",
-      "status": "out",
-      "details": "Hallander (lower-body) has been placed on IR."
-    },
-    {
       "name": "Jonah Gadjovich",
       "team": "FLA",
       "status": "ir",
@@ -187,13 +163,7 @@
       "name": "Matthew Tkachuk",
       "team": "FLA",
       "status": "dtd",
-      "details": "Tkachuk (upper-body) is considered day-to-day with the injury he suffered Saturday in Detroit."
-    },
-    {
-      "name": "Lars Eller",
-      "team": "FLA",
-      "status": "dtd",
-      "details": "Eller (undisclosed) is out vs. Pittsburgh on Thursday."
+      "details": "Tkachuk will miss Florida's next two games with an upper-body injury."
     },
     {
       "name": "Quinton Byfield",
@@ -212,30 +182,6 @@
       "team": "MIN",
       "status": "out",
       "details": "Trenin (lower body) requires surgery and will miss 10-12 weeks."
-    },
-    {
-      "name": "Jonas Brodin",
-      "team": "MIN",
-      "status": "dtd",
-      "details": "Brodin (lower body) is expected to return on Tuesday."
-    },
-    {
-      "name": "Nick Foligno",
-      "team": "MIN",
-      "status": "dtd",
-      "details": "Foligno (personal) will be out vs. Winnipeg on Saturday."
-    },
-    {
-      "name": "Chris Kreider",
-      "team": "MTL",
-      "status": "ir",
-      "details": "Kreider (lower-body) will miss 6-to-8 weeks."
-    },
-    {
-      "name": "Ivan Demidov",
-      "team": "MTL",
-      "status": "dtd",
-      "details": "Demidov (undisclosed) will remain out vs. Columbus on Saturday."
     },
     {
       "name": "Nino Niederreiter",
@@ -340,18 +286,6 @@
       "details": "Dorofeyev (lower-body) is expected to be out week-to-week."
     },
     {
-      "name": "William Eklund",
-      "team": "OTT",
-      "status": "ir",
-      "details": "Eklund (ankle) resumed skating and is hopeful to return after Christmas."
-    },
-    {
-      "name": "Warren Foegele",
-      "team": "OTT",
-      "status": "out",
-      "details": "Foegele is out indefinitely with a fractured jaw."
-    },
-    {
       "name": "Nikita Grebenkin",
       "team": "PHI",
       "status": "ir",
@@ -367,19 +301,7 @@
       "name": "Porter Martone",
       "team": "PHI",
       "status": "dtd",
-      "details": "Martone (illness) has a chance to return vs. Calgary on Friday."
-    },
-    {
-      "name": "Travis Konecny",
-      "team": "PHI",
-      "status": "dtd",
-      "details": "Konecny missed Sunday's practice due to illness and will be a game-time decision on Monday."
-    },
-    {
-      "name": "Cam York",
-      "team": "PHI",
-      "status": "dtd",
-      "details": "York missed Sunday's practice due to an undisclosed injury and will be a game-time decision on Monday."
+      "details": "Martone (illness) will be a game-time decision vs. Florida on Monday."
     },
     {
       "name": "Ryan Graves",
@@ -403,19 +325,25 @@
       "name": "Trevor van Riemsdyk",
       "team": "PIT",
       "status": "dtd",
-      "details": "van Reimsdyk (upper-body) missed practice on Friday and is considered day-to-day."
+      "details": "van Riemsdyk (upper-body) has been placed on IR."
     },
     {
       "name": "Igor Chernyshov",
       "team": "SJS",
       "status": "ir",
-      "details": "Chernyshov (upper-body) is considered week-to-week."
+      "details": "Chernyshov (upper-body) will travel on San Jose's upcoming three-game road trip."
     },
     {
       "name": "Quentin Musty",
       "team": "SJS",
       "status": "ir",
       "details": "Musty (upper-body) will remain out week-to-week."
+    },
+    {
+      "name": "Tyler Toffoli",
+      "team": "SJS",
+      "status": "dtd",
+      "details": "Toffoli (illness) is out vs. Vancouver on Monday."
     },
     {
       "name": "Jared McCann",
@@ -556,6 +484,12 @@
       "details": "DeBrusk (lower-body) is out vs. Dallas on Saturday."
     },
     {
+      "name": "Brett Howden",
+      "team": "VGK",
+      "status": "ir",
+      "details": "Howden is week-to-week with an upper-body injury."
+    },
+    {
       "name": "Jakob Chychrun",
       "team": "WSH",
       "status": "ir",
@@ -586,16 +520,52 @@
       "details": "Iafallo (lower-body) was a full participant in Friday's practice."
     },
     {
-      "name": "Tim Washe",
-      "team": "ANA",
+      "name": "Alec Regula",
+      "team": "EDM",
       "status": "ir",
-      "details": "Washe (hamstring/laceration) has been placed on IR."
+      "details": "Regula (undisclosed) has been placed on LTIR."
     },
     {
-      "name": "Troy Terry",
-      "team": "ANA",
+      "name": "Frederik Andersen",
+      "team": "EDM",
+      "status": "ir",
+      "details": "Andersen (undisclosed) is expected to be out until December."
+    },
+    {
+      "name": "Zach Hyman",
+      "team": "EDM",
+      "status": "dtd",
+      "details": "Hyman (concussion) has been placed on IR."
+    },
+    {
+      "name": "Filip Hallander",
+      "team": "EDM",
       "status": "out",
-      "details": "Terry is out week-to-week with a lower-body injury."
+      "details": "Hallander (lower-body) has been placed on IR."
+    },
+    {
+      "name": "Chris Kreider",
+      "team": "MTL",
+      "status": "ir",
+      "details": "Kreider (lower-body) will miss 6-to-8 weeks."
+    },
+    {
+      "name": "Ivan Demidov",
+      "team": "MTL",
+      "status": "dtd",
+      "details": "Demidov (undisclosed) will remain out vs. Columbus on Saturday."
+    },
+    {
+      "name": "William Eklund",
+      "team": "OTT",
+      "status": "ir",
+      "details": "Eklund (ankle) resumed skating and is hopeful to return after Christmas."
+    },
+    {
+      "name": "Warren Foegele",
+      "team": "OTT",
+      "status": "out",
+      "details": "Foegele is out indefinitely with a fractured jaw."
     },
     {
       "name": "Nikolaj Ehlers",
@@ -620,12 +590,6 @@
       "team": "CHI",
       "status": "out",
       "details": "Kane (lower-body) has a chance to return on Saturday vs. Utah."
-    },
-    {
-      "name": "Tomas Hertl",
-      "team": "VGK",
-      "status": "dtd",
-      "details": "Hertl (upper-body) left Thursday's game vs. Ottawa and did not return."
     }
   ]
 }

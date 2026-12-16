@@ -1,55 +1,55 @@
 {
-  "date": "2026-12-15",
-  "date_fr": "15 décembre 2026",
+  "date": "2026-12-16",
+  "date_fr": "16 décembre 2026",
   "source": "HockeyDG.com",
   "articles": [
     {
-      "date": "2026-12-14",
-      "date_fr": "14 décembre 2026",
-      "date_courte": "14 déc.",
-      "league": "NHL",
-      "title": "Point retrouve son tir, Carlsson tranche à Toronto : le dimanche des réveils",
-      "anchor": "article-fr-point-retrouve-son-tir-carlsson-tranche-a-toronto-le-dimanche-des-reveils-2026-12-14"
+      "date": "2026-12-15",
+      "date_fr": "15 décembre 2026",
+      "date_courte": "15 déc.",
+      "league": "WHL",
+      "title": "Espoir en feu : Brock Cripps, le défenseur qui mène Prince Albert au pointage",
+      "anchor": "article-fr-brock-cripps-prince-albert-2026-12-15"
     },
     {
-      "date": "2026-12-14",
-      "date_fr": "14 décembre 2026",
-      "date_courte": "14 déc.",
+      "date": "2026-12-15",
+      "date_fr": "15 décembre 2026",
+      "date_courte": "15 déc.",
+      "league": "NHL",
+      "title": "Larkin mène la charge, le Canadien casse la série d'Edmonton",
+      "anchor": "article-fr-larkin-mene-la-charge-le-canadien-casse-la-serie-d-edmonton-2026-12-15"
+    },
+    {
+      "date": "2026-12-15",
+      "date_fr": "15 décembre 2026",
+      "date_courte": "15 déc.",
+      "league": "PWHL",
+      "title": "Deux matchs de suspension pour Ella Shelton, Toronto déjà amochée en défensive",
+      "anchor": "article-fr-deux-matchs-de-suspension-pour-ella-shelton-toronto-deja-amochee-en-defensive-2026-12-15"
+    },
+    {
+      "date": "2026-12-15",
+      "date_fr": "15 décembre 2026",
+      "date_courte": "15 déc.",
+      "league": "LIIGA",
+      "title": "Sami Kapanen congédié à Lahti, un pari suédois pour sauver les Pelicans",
+      "anchor": "article-fr-sami-kapanen-congedie-a-lahti-un-pari-suedois-pour-sauver-les-pelicans-2026-12-15"
+    },
+    {
+      "date": "2026-12-15",
+      "date_fr": "15 décembre 2026",
+      "date_courte": "15 déc.",
+      "league": "QMJHL",
+      "title": "Onze de suite pour les Remparts, même sans leurs gros morceaux",
+      "anchor": "article-fr-onze-de-suite-pour-les-remparts-meme-sans-leurs-gros-morceaux-2026-12-15"
+    },
+    {
+      "date": "2026-12-15",
+      "date_fr": "15 décembre 2026",
+      "date_courte": "15 déc.",
       "league": "IIHF",
-      "title": "Le camp junior du Canada s'ouvre à Calgary, sans Brady Martin pour l'instant",
-      "anchor": "article-fr-le-camp-junior-du-canada-s-ouvre-a-calgary-sans-brady-martin-pour-l-instant-2026-12-14"
-    },
-    {
-      "date": "2026-12-14",
-      "date_fr": "14 décembre 2026",
-      "date_courte": "14 déc.",
-      "league": "PWHL",
-      "title": "Watts rejoint Poulin au sommet : un record qui se joue pendant que la capitaine se soigne",
-      "anchor": "article-fr-watts-rejoint-poulin-au-sommet-un-record-qui-se-joue-pendant-que-la-capitaine-se-soigne-2026-12-14"
-    },
-    {
-      "date": "2026-12-14",
-      "date_fr": "14 décembre 2026",
-      "date_courte": "14 déc.",
-      "league": "NCAA",
-      "title": "Mené 3-1, Dartmouth renverse tout en une période",
-      "anchor": "article-fr-mene-3-1-dartmouth-renverse-tout-en-une-periode-2026-12-14"
-    },
-    {
-      "date": "2026-12-13",
-      "date_fr": "13 décembre 2026",
-      "date_courte": "13 déc.",
-      "league": "NHL",
-      "title": "Caufield débloque, Hutson distribue : le Canadien respire enfin à Columbus",
-      "anchor": "article-fr-caufield-debloque-hutson-distribue-le-canadien-respire-enfin-a-columbus-2026-12-13"
-    },
-    {
-      "date": "2026-12-13",
-      "date_fr": "13 décembre 2026",
-      "date_courte": "13 déc.",
-      "league": "PWHL",
-      "title": "Deux matchs, zéro but accordé : Desbiens et la Victoire écrivent une première",
-      "anchor": "article-fr-deux-matchs-zero-but-accorde-desbiens-et-la-victoire-ecrivent-une-premiere-2026-12-13"
+      "title": "Will Horcoff manquera le Mondial junior, les États-Unis perdent un morceau",
+      "anchor": "article-fr-will-horcoff-manquera-le-mondial-junior-les-etats-unis-perdent-un-morceau-2026-12-15"
     }
   ]
 }
