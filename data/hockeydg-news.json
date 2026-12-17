@@ -1,8 +1,48 @@
 {
-  "date": "2026-12-16",
-  "date_fr": "16 décembre 2026",
+  "date": "2026-12-17",
+  "date_fr": "17 décembre 2026",
   "source": "HockeyDG.com",
   "articles": [
+    {
+      "date": "2026-12-16",
+      "date_fr": "16 décembre 2026",
+      "date_courte": "16 déc.",
+      "league": "NHL",
+      "title": "Ovechkin tranche à Dallas, une soirée de buts en toute fin",
+      "anchor": "article-fr-ovechkin-tranche-a-dallas-une-soiree-de-buts-en-toute-fin-2026-12-16"
+    },
+    {
+      "date": "2026-12-16",
+      "date_fr": "16 décembre 2026",
+      "date_courte": "16 déc.",
+      "league": "AHL",
+      "title": "Le Rocket prend la tête du Nord à Toronto",
+      "anchor": "article-fr-le-rocket-prend-la-tete-du-nord-a-toronto-2026-12-16"
+    },
+    {
+      "date": "2026-12-16",
+      "date_fr": "16 décembre 2026",
+      "date_courte": "16 déc.",
+      "league": "PWHL",
+      "title": "Mrázová, encore elle : Ottawa gagne en tirs de barrage",
+      "anchor": "article-fr-mrazova-encore-elle-ottawa-gagne-en-tirs-de-barrage-2026-12-16"
+    },
+    {
+      "date": "2026-12-16",
+      "date_fr": "16 décembre 2026",
+      "date_courte": "16 déc.",
+      "league": "KHL",
+      "title": "Le Lokomotiv repart du bon pied à Saint-Pétersbourg",
+      "anchor": "article-fr-le-lokomotiv-repart-du-bon-pied-a-saint-petersbourg-2026-12-16"
+    },
+    {
+      "date": "2026-12-16",
+      "date_fr": "16 décembre 2026",
+      "date_courte": "16 déc.",
+      "league": "IIHF",
+      "title": "Treize joueurs de la NCAA : le Canada junior a changé de visage",
+      "anchor": "article-fr-treize-joueurs-de-la-ncaa-le-canada-junior-a-change-de-visage-2026-12-16"
+    },
     {
       "date": "2026-12-15",
       "date_fr": "15 décembre 2026",
@@ -10,46 +50,6 @@
       "league": "WHL",
       "title": "Espoir en feu : Brock Cripps, le défenseur qui mène Prince Albert au pointage",
       "anchor": "article-fr-brock-cripps-prince-albert-2026-12-15"
-    },
-    {
-      "date": "2026-12-15",
-      "date_fr": "15 décembre 2026",
-      "date_courte": "15 déc.",
-      "league": "NHL",
-      "title": "Larkin mène la charge, le Canadien casse la série d'Edmonton",
-      "anchor": "article-fr-larkin-mene-la-charge-le-canadien-casse-la-serie-d-edmonton-2026-12-15"
-    },
-    {
-      "date": "2026-12-15",
-      "date_fr": "15 décembre 2026",
-      "date_courte": "15 déc.",
-      "league": "PWHL",
-      "title": "Deux matchs de suspension pour Ella Shelton, Toronto déjà amochée en défensive",
-      "anchor": "article-fr-deux-matchs-de-suspension-pour-ella-shelton-toronto-deja-amochee-en-defensive-2026-12-15"
-    },
-    {
-      "date": "2026-12-15",
-      "date_fr": "15 décembre 2026",
-      "date_courte": "15 déc.",
-      "league": "LIIGA",
-      "title": "Sami Kapanen congédié à Lahti, un pari suédois pour sauver les Pelicans",
-      "anchor": "article-fr-sami-kapanen-congedie-a-lahti-un-pari-suedois-pour-sauver-les-pelicans-2026-12-15"
-    },
-    {
-      "date": "2026-12-15",
-      "date_fr": "15 décembre 2026",
-      "date_courte": "15 déc.",
-      "league": "QMJHL",
-      "title": "Onze de suite pour les Remparts, même sans leurs gros morceaux",
-      "anchor": "article-fr-onze-de-suite-pour-les-remparts-meme-sans-leurs-gros-morceaux-2026-12-15"
-    },
-    {
-      "date": "2026-12-15",
-      "date_fr": "15 décembre 2026",
-      "date_courte": "15 déc.",
-      "league": "IIHF",
-      "title": "Will Horcoff manquera le Mondial junior, les États-Unis perdent un morceau",
-      "anchor": "article-fr-will-horcoff-manquera-le-mondial-junior-les-etats-unis-perdent-un-morceau-2026-12-15"
     }
   ]
 }
