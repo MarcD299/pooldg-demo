@@ -1,55 +1,55 @@
 {
-  "date": "2026-12-18",
-  "date_fr": "18 décembre 2026",
+  "date": "2026-12-19",
+  "date_fr": "19 décembre 2026",
   "source": "HockeyDG.com",
   "articles": [
     {
-      "date": "2026-12-17",
-      "date_fr": "17 décembre 2026",
-      "date_courte": "17 déc.",
+      "date": "2026-12-18",
+      "date_fr": "18 décembre 2026",
+      "date_courte": "18 déc.",
       "league": "NHL",
-      "title": "Celebrini et Stenberg dépassent Gretzky et Kurri, à leur façon",
-      "anchor": "article-fr-celebrini-et-stenberg-depassent-gretzky-et-kurri-a-leur-facon-2026-12-17"
+      "title": "Alfredsson quitte le banc des Leafs, sans date de retour",
+      "anchor": "article-fr-alfredsson-quitte-le-banc-des-leafs-sans-date-de-retour-2026-12-18"
     },
     {
-      "date": "2026-12-17",
-      "date_fr": "17 décembre 2026",
-      "date_courte": "17 déc.",
+      "date": "2026-12-18",
+      "date_fr": "18 décembre 2026",
+      "date_courte": "18 déc.",
+      "league": "NHL",
+      "title": "Trois blessés dans l'avion : le Canadien voit enfin la lumière",
+      "anchor": "article-fr-trois-blesses-dans-l-avion-le-canadien-voit-enfin-la-lumiere-2026-12-18"
+    },
+    {
+      "date": "2026-12-18",
+      "date_fr": "18 décembre 2026",
+      "date_courte": "18 déc.",
       "league": "PWHL",
-      "title": "Quarante arrêts n'ont pas suffi : la Victoire tombe à Boston",
-      "anchor": "article-fr-quarante-arrets-n-ont-pas-suffi-la-victoire-tombe-a-boston-2026-12-17"
+      "title": "Première victoire de l'histoire du Havoc, et Müller entre dans les livres",
+      "anchor": "article-fr-premiere-victoire-de-l-histoire-du-havoc-et-muller-entre-dans-les-livres-2026-12-18"
     },
     {
-      "date": "2026-12-17",
-      "date_fr": "17 décembre 2026",
-      "date_courte": "17 déc.",
+      "date": "2026-12-18",
+      "date_fr": "18 décembre 2026",
+      "date_courte": "18 déc.",
       "league": "QMJHL",
-      "title": "Douze de suite pour les Remparts, et Scantlebury ne ralentit pas",
-      "anchor": "article-fr-douze-de-suite-pour-les-remparts-et-scantlebury-ne-ralentit-pas-2026-12-17"
+      "title": "Onze buts à Moncton : les Mooseheads se déchaînent avant Noël",
+      "anchor": "article-fr-onze-buts-a-moncton-les-mooseheads-se-dechainent-avant-noel-2026-12-18"
     },
     {
-      "date": "2026-12-17",
-      "date_fr": "17 décembre 2026",
-      "date_courte": "17 déc.",
-      "league": "NCAA",
-      "title": "Un plafond de 20 % d'étrangers menace le hockey universitaire américain",
-      "anchor": "article-fr-un-plafond-de-20-d-etrangers-menace-le-hockey-universitaire-americain-2026-12-17"
+      "date": "2026-12-18",
+      "date_fr": "18 décembre 2026",
+      "date_courte": "18 déc.",
+      "league": "IIHF",
+      "title": "Cole Reschny capitaine du Canada : le Mondial junior se joue à domicile",
+      "anchor": "article-fr-cole-reschny-capitaine-du-canada-le-mondial-junior-se-joue-a-domicile-2026-12-18"
     },
     {
-      "date": "2026-12-17",
-      "date_fr": "17 décembre 2026",
-      "date_courte": "17 déc.",
-      "league": "SHL",
-      "title": "Samedi, la Suède joue dehors : 20 000 personnes attendues à Tierp",
-      "anchor": "article-fr-samedi-la-suede-joue-dehors-20-000-personnes-attendues-a-tierp-2026-12-17"
-    },
-    {
-      "date": "2026-12-16",
-      "date_fr": "16 décembre 2026",
-      "date_courte": "16 déc.",
-      "league": "NHL",
-      "title": "Ovechkin tranche à Dallas, une soirée de buts en toute fin",
-      "anchor": "article-fr-ovechkin-tranche-a-dallas-une-soiree-de-buts-en-toute-fin-2026-12-16"
+      "date": "2026-12-18",
+      "date_fr": "18 décembre 2026",
+      "date_courte": "18 déc.",
+      "league": "AHL",
+      "title": "Neuf blessés, premier de division : le Rocket tient bon à Laval",
+      "anchor": "article-fr-neuf-blesses-premier-de-division-le-rocket-tient-bon-a-laval-2026-12-18"
     }
   ]
 }
