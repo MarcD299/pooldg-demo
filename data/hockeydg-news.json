@@ -1,55 +1,55 @@
 {
-  "date": "2026-12-22",
-  "date_fr": "22 décembre 2026",
+  "date": "2026-12-23",
+  "date_fr": "23 décembre 2026",
   "source": "HockeyDG.com",
   "articles": [
+    {
+      "date": "2026-12-22",
+      "date_fr": "22 décembre 2026",
+      "date_courte": "22 déc.",
+      "league": "NHL",
+      "title": "Robert Thomas atteint les 500 points, et les Blues renversent les Panthers 7-5",
+      "anchor": "article-fr-robert-thomas-atteint-les-500-points-et-les-blues-renversent-les-panthers-7-5-2026-12-22"
+    },
+    {
+      "date": "2026-12-22",
+      "date_fr": "22 décembre 2026",
+      "date_courte": "22 déc.",
+      "league": "NHL",
+      "title": "Canadiens : Kreider pourrait revenir mardi, Guhle reprend l'entraînement avec le groupe",
+      "anchor": "article-fr-canadiens-kreider-pourrait-revenir-mardi-guhle-reprend-l-entrainement-avec-le-groupe-2026-12-22"
+    },
+    {
+      "date": "2026-12-22",
+      "date_fr": "22 décembre 2026",
+      "date_courte": "22 déc.",
+      "league": "QMJHL",
+      "title": "Un quota d'étrangers en NCAA : la LHJMQ y voit une chance de rapatrier des joueurs",
+      "anchor": "article-fr-un-quota-d-etrangers-en-ncaa-la-lhjmq-y-voit-une-chance-de-rapatrier-des-joueurs-2026-12-22"
+    },
+    {
+      "date": "2026-12-22",
+      "date_fr": "22 décembre 2026",
+      "date_courte": "22 déc.",
+      "league": "IIHF",
+      "title": "Mondial junior : les États-Unis blanchissent la Lettonie 5-0 en match préparatoire",
+      "anchor": "article-fr-mondial-junior-les-etats-unis-blanchissent-la-lettonie-5-0-en-match-preparatoire-2026-12-22"
+    },
     {
       "date": "2026-12-21",
       "date_fr": "21 décembre 2026",
       "date_courte": "21 déc.",
-      "league": "NHL",
-      "title": "MacKinnon revient, marque deux fois, et Colorado s'en sort en prolongation",
-      "anchor": "article-fr-mackinnon-revient-marque-deux-fois-et-colorado-s-en-sort-en-prolongation-2026-12-21"
+      "league": "NCAA",
+      "title": "Boston College suspend son programme masculin après une enquête sur du bizutage",
+      "anchor": "article-fr-boston-college-suspend-son-programme-masculin-apres-une-enquete-sur-du-bizutage-2026-12-21"
     },
     {
       "date": "2026-12-21",
       "date_fr": "21 décembre 2026",
       "date_courte": "21 déc.",
       "league": "PWHL",
-      "title": "La Victoire se réveille trop tard au Minnesota, San Jose signe sa première victoire",
-      "anchor": "article-fr-la-victoire-se-reveille-trop-tard-au-minnesota-san-jose-signe-sa-premiere-victoire-2026-12-21"
-    },
-    {
-      "date": "2026-12-21",
-      "date_fr": "21 décembre 2026",
-      "date_courte": "21 déc.",
-      "league": "IIHF",
-      "title": "Les deux Caleb mènent le Canada à un gain de 5-2 contre la Suède",
-      "anchor": "article-fr-les-deux-caleb-menent-le-canada-a-un-gain-de-5-2-contre-la-suede-2026-12-21"
-    },
-    {
-      "date": "2026-12-21",
-      "date_fr": "21 décembre 2026",
-      "date_courte": "21 déc.",
-      "league": "QMJHL",
-      "title": "Les Remparts comblent leur poste de 20 ans avec Ross Campbell",
-      "anchor": "article-fr-les-remparts-comblent-leur-poste-de-20-ans-avec-ross-campbell-2026-12-21"
-    },
-    {
-      "date": "2026-12-21",
-      "date_fr": "21 décembre 2026",
-      "date_courte": "21 déc.",
-      "league": "AHL",
-      "title": "Un seul joueur marque, et le Rocket repart les mains vides de Hamilton",
-      "anchor": "article-fr-un-seul-joueur-marque-et-le-rocket-repart-les-mains-vides-de-hamilton-2026-12-21"
-    },
-    {
-      "date": "2026-12-20",
-      "date_fr": "20 décembre 2026",
-      "date_courte": "20 déc.",
-      "league": "NHL",
-      "title": "Les Islanders perdent leur capitaine pour au moins un mois",
-      "anchor": "article-fr-les-islanders-perdent-leur-capitaine-pour-au-moins-un-mois-2026-12-20"
+      "title": "La capitaine des Sceptres, Renata Fast, placée sur la liste des blessées à long terme",
+      "anchor": "article-fr-la-capitaine-des-sceptres-renata-fast-placee-sur-la-liste-des-blessees-a-long-terme-2026-12-21"
     }
   ]
 }
