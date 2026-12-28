@@ -1,55 +1,55 @@
 {
-  "date": "2026-12-27",
-  "date_fr": "27 décembre 2026",
+  "date": "2026-12-28",
+  "date_fr": "28 décembre 2026",
   "source": "HockeyDG.com",
   "articles": [
+    {
+      "date": "2026-12-27",
+      "date_fr": "27 décembre 2026",
+      "date_courte": "27 déc.",
+      "league": "NHL",
+      "title": "Bolduc tranche en prolongation, mais Montréal perd Slafkovsky et Larkin",
+      "anchor": "article-fr-bolduc-tranche-en-prolongation-mais-montreal-perd-slafkovsky-et-larkin-2026-12-27"
+    },
+    {
+      "date": "2026-12-27",
+      "date_fr": "27 décembre 2026",
+      "date_courte": "27 déc.",
+      "league": "IIHF",
+      "title": "Cootes réussit un tour du chapeau à la maison, le Canada ouvre le Mondial junior par un gain de 7-3",
+      "anchor": "article-fr-cootes-reussit-un-tour-du-chapeau-a-la-maison-le-canada-ouvre-le-mondial-junior-par-un-gain-de-7-3-2026-12-27"
+    },
+    {
+      "date": "2026-12-27",
+      "date_fr": "27 décembre 2026",
+      "date_courte": "27 déc.",
+      "league": "PWHL",
+      "title": "La Victoire revient de l'arrière, Ottawa tranche en 50 secondes de prolongation",
+      "anchor": "article-fr-la-victoire-revient-de-l-arriere-ottawa-tranche-en-50-secondes-de-prolongation-2026-12-27"
+    },
+    {
+      "date": "2026-12-27",
+      "date_fr": "27 décembre 2026",
+      "date_courte": "27 déc.",
+      "league": "NCAA",
+      "title": "Sept secondes à Davos : les universitaires américains échappent leur ouverture de la Coupe Spengler",
+      "anchor": "article-fr-sept-secondes-a-davos-les-universitaires-americains-echappent-leur-ouverture-de-la-coupe-spengler-2026-12-27"
+    },
+    {
+      "date": "2026-12-27",
+      "date_fr": "27 décembre 2026",
+      "date_courte": "27 déc.",
+      "league": "KHL",
+      "title": "Le Spartak blanchit le Lokomotiv 4-0, le Lada met fin à neuf défaites de suite",
+      "anchor": "article-fr-le-spartak-blanchit-le-lokomotiv-4-0-le-lada-met-fin-a-neuf-defaites-de-suite-2026-12-27"
+    },
     {
       "date": "2026-12-26",
       "date_fr": "26 décembre 2026",
       "date_courte": "26 déc.",
       "league": "NHL",
-      "title": "Le lendemain de Noël revient à Montréal, et Hutson chasse un record vieux de 50 ans",
-      "anchor": "article-fr-le-lendemain-de-noel-revient-a-montreal-et-hutson-chasse-un-record-vieux-de-50-ans-2026-12-26"
-    },
-    {
-      "date": "2026-12-26",
-      "date_fr": "26 décembre 2026",
-      "date_courte": "26 déc.",
-      "league": "PWHL",
-      "title": "La Victoire ouvre le premier lendemain de Noël de la PWHL, à la Place Bell",
-      "anchor": "article-fr-la-victoire-ouvre-le-premier-lendemain-de-noel-de-la-pwhl-a-la-place-bell-2026-12-26"
-    },
-    {
-      "date": "2026-12-26",
-      "date_fr": "26 décembre 2026",
-      "date_courte": "26 déc.",
-      "league": "IIHF",
-      "title": "Cinq matchs de suspension pour Tomka, et la Norvège commence sans Kjølmoen",
-      "anchor": "article-fr-cinq-matchs-de-suspension-pour-tomka-et-la-norvege-commence-sans-kjlmoen-2026-12-26"
-    },
-    {
-      "date": "2026-12-26",
-      "date_fr": "26 décembre 2026",
-      "date_courte": "26 déc.",
-      "league": "KHL",
-      "title": "L'Est se resserre : le Metallurg tombe à domicile, l'Avangard et le Traktor avancent",
-      "anchor": "article-fr-l-est-se-resserre-le-metallurg-tombe-a-domicile-l-avangard-et-le-traktor-avancent-2026-12-26"
-    },
-    {
-      "date": "2026-12-26",
-      "date_fr": "26 décembre 2026",
-      "date_courte": "26 déc.",
-      "league": "NATIONAL-LEAGUE",
-      "title": "Genève-Servette garde son centre : Manninen prolonge jusqu'en 2029",
-      "anchor": "article-fr-geneve-servette-garde-son-centre-manninen-prolonge-jusqu-en-2029-2026-12-26"
-    },
-    {
-      "date": "2026-12-25",
-      "date_fr": "25 décembre 2026",
-      "date_courte": "25 déc.",
-      "league": "QMJHL",
-      "title": "Espoir en feu : Jamie Glance, l'autre candidat de premier tour de Saint John",
-      "anchor": "article-fr-jamie-glance-sea-dogs-2026-12-25"
+      "title": "Nelson Skalbania, l'homme qui a signé Gretzky à 17 ans, s'éteint à 88 ans",
+      "anchor": "article-fr-nelson-skalbania-l-homme-qui-a-signe-gretzky-a-17-ans-s-eteint-a-88-ans-2026-12-26"
     }
   ]
 }
