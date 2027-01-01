@@ -1,6 +1,6 @@
 {
   "league": "DG des Pals",
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "method": "Équipes réelles du pool DG DES PALS sur Marqueur, importées le 27 octobre 2026 (actifs, réservistes, recrues). Statistiques de saison LNH; pointage PoolDG : 12 meilleurs attaquants, 6 meilleurs défenseurs, 2 meilleurs gardiens. Statistiques LNH rafraîchies le 2 novembre 2026 (correction Bleyl conservée). Règle de pointage changée le 2 novembre 2026 : actifs seulement (les réservistes ne comptent plus).",
   "scoring_demo": "Pointage : 12 meilleurs attaquants + 6 meilleurs défenseurs (1 pt par point) et 2 meilleurs gardiens (2 pts par victoire, 1 pt par défaite en prolongation ou tirs de barrage, 1 pt par passe, 5 pts par but, +3 pts pour un jeu blanc — donc 5 pts au total pour un jeu blanc). Actifs seulement : les réservistes et les recrues ne comptent jamais.",
   "poolers": [
@@ -41,8 +41,8 @@
           "team": "WPG",
           "pos": "L",
           "g": 27,
-          "a": 21,
-          "pts": 48
+          "a": 22,
+          "pts": 49
         },
         {
           "id": 8481559,
@@ -76,9 +76,9 @@
           "name": "Logan Stankoven",
           "team": "CAR",
           "pos": "C",
-          "g": 14,
-          "a": 19,
-          "pts": 33
+          "g": 15,
+          "a": 20,
+          "pts": 35
         },
         {
           "id": 8482699,
@@ -86,17 +86,17 @@
           "team": "UTA",
           "pos": "R",
           "g": 12,
-          "a": 13,
-          "pts": 25
+          "a": 14,
+          "pts": 26
         },
         {
           "id": 8478440,
           "name": "Dylan Strome",
           "team": "WSH",
           "pos": "C",
-          "g": 8,
-          "a": 22,
-          "pts": 30
+          "g": 10,
+          "a": 23,
+          "pts": 33
         },
         {
           "id": 8476881,
@@ -178,8 +178,8 @@
           "name": "Karel Vejmelka",
           "team": "UTA",
           "pos": "G",
-          "pj": 29,
-          "w": 15,
+          "pj": 30,
+          "w": 16,
           "l": 10,
           "otl": 3,
           "a": 1,
@@ -251,10 +251,10 @@
           "name": "Matt Coronato",
           "team": "CGY",
           "pos": "R",
-          "gp": 40,
+          "gp": 41,
           "g": 10,
-          "a": 16,
-          "pts": 26
+          "a": 17,
+          "pts": 27
         },
         {
           "id": null,
@@ -321,10 +321,10 @@
           "name": "Ilya Protas",
           "team": "WSH",
           "pos": "L",
-          "gp": 37,
+          "gp": 38,
           "g": 7,
-          "a": 15,
-          "pts": 22
+          "a": 16,
+          "pts": 23
         },
         {
           "id": null,
@@ -401,7 +401,7 @@
           "name": "Zayne Parekh",
           "team": "CGY",
           "pos": "D",
-          "gp": 37,
+          "gp": 38,
           "g": 2,
           "a": 11,
           "pts": 13
@@ -417,8 +417,8 @@
           "pts": null
         }
       ],
-      "sk_pts": 625,
-      "score": 685,
+      "sk_pts": 632,
+      "score": 694,
       "picks": {
         "2027": {
           "regular": [
@@ -599,7 +599,7 @@
           ]
         }
       },
-      "go_pts": 60
+      "go_pts": 62
     },
     {
       "name": "FLORIDE",
@@ -646,9 +646,9 @@
           "name": "Drake Batherson",
           "team": "OTT",
           "pos": "R",
-          "g": 15,
-          "a": 14,
-          "pts": 29
+          "g": 16,
+          "a": 16,
+          "pts": 32
         },
         {
           "id": 8476887,
@@ -665,8 +665,8 @@
           "team": "NYR",
           "pos": "C",
           "g": 13,
-          "a": 23,
-          "pts": 36
+          "a": 25,
+          "pts": 38
         },
         {
           "id": 8477960,
@@ -746,8 +746,8 @@
           "team": "DET",
           "pos": "D",
           "g": 7,
-          "a": 9,
-          "pts": 16
+          "a": 10,
+          "pts": 17
         },
         {
           "id": 8478469,
@@ -755,8 +755,8 @@
           "team": "OTT",
           "pos": "D",
           "g": 2,
-          "a": 18,
-          "pts": 20
+          "a": 19,
+          "pts": 21
         },
         {
           "id": 8480015,
@@ -803,7 +803,7 @@
           "name": "Ryan McDonagh",
           "team": "TBL",
           "pos": "D",
-          "gp": 40,
+          "gp": 41,
           "g": 3,
           "a": 6,
           "pts": 9
@@ -813,14 +813,14 @@
           "name": "Jordan Binnington",
           "team": "STL",
           "pos": "G",
-          "gp": 12,
-          "w": 5,
+          "gp": 13,
+          "w": 6,
           "l": 5,
           "otl": 1,
           "a": 0,
           "g": 0,
           "so": 0,
-          "pj": 12
+          "pj": 13
         },
         {
           "id": 8477511,
@@ -878,7 +878,7 @@
           "name": "Marco Kasper",
           "team": "DET",
           "pos": "C",
-          "gp": 23,
+          "gp": 24,
           "g": 5,
           "a": 5,
           "pts": 10
@@ -888,7 +888,7 @@
           "name": "Hendrix Lapierre",
           "team": "PIT",
           "pos": "C",
-          "gp": 31,
+          "gp": 32,
           "g": 6,
           "a": 6,
           "pts": 12
@@ -928,10 +928,10 @@
           "name": "Shane Pinto",
           "team": "OTT",
           "pos": "C",
-          "gp": 40,
-          "g": 15,
-          "a": 13,
-          "pts": 28
+          "gp": 41,
+          "g": 16,
+          "a": 15,
+          "pts": 31
         },
         {
           "id": null,
@@ -1030,18 +1030,18 @@
           "name": "Arturs Silovs",
           "team": "PIT",
           "pos": "G",
-          "gp": 22,
+          "gp": 23,
           "w": 9,
-          "l": 12,
+          "l": 13,
           "otl": 1,
           "a": 0,
           "g": 0,
-          "pj": 22,
+          "pj": 23,
           "so": 2
         }
       ],
-      "sk_pts": 545,
-      "score": 605,
+      "sk_pts": 552,
+      "score": 612,
       "picks": {
         "2027": {
           "regular": [
@@ -1251,9 +1251,9 @@
           "name": "Alexis Lafrenière",
           "team": "NYR",
           "pos": "L",
-          "g": 18,
+          "g": 20,
           "a": 23,
-          "pts": 41
+          "pts": 43
         },
         {
           "id": 8484153,
@@ -1279,17 +1279,17 @@
           "team": "UTA",
           "pos": "C",
           "g": 19,
-          "a": 22,
-          "pts": 41
+          "a": 23,
+          "pts": 42
         },
         {
           "id": 8478449,
           "name": "Roope Hintz",
           "team": "DAL",
           "pos": "C",
-          "g": 10,
+          "g": 11,
           "a": 19,
-          "pts": 29
+          "pts": 30
         },
         {
           "id": 8481533,
@@ -1324,8 +1324,8 @@
           "team": "STL",
           "pos": "C",
           "g": 9,
-          "a": 33,
-          "pts": 42
+          "a": 34,
+          "pts": 43
         },
         {
           "id": 8485366,
@@ -1350,9 +1350,9 @@
           "name": "Thomas Harley",
           "team": "DAL",
           "pos": "D",
-          "g": 3,
+          "g": 4,
           "a": 19,
-          "pts": 22
+          "pts": 23
         },
         {
           "id": 8480434,
@@ -1410,9 +1410,9 @@
           "name": "Stuart Skinner",
           "team": "WPG",
           "pos": "G",
-          "pj": 28,
+          "pj": 29,
           "w": 13,
-          "l": 9,
+          "l": 10,
           "otl": 5,
           "a": 1,
           "g": 0,
@@ -1435,14 +1435,14 @@
           "name": "Jet Greaves",
           "team": "CBJ",
           "pos": "G",
-          "gp": 21,
+          "gp": 22,
           "w": 8,
           "l": 12,
           "otl": 0,
           "a": 0,
           "g": 0,
           "so": 1,
-          "pj": 21
+          "pj": 22
         },
         {
           "id": 8482259,
@@ -1491,7 +1491,7 @@
           "name": "Michael Brandsegg-Nygård",
           "team": "DET",
           "pos": "R",
-          "gp": 40,
+          "gp": 41,
           "g": 6,
           "a": 11,
           "pts": 17
@@ -1501,7 +1501,7 @@
           "name": "Trevor Connelly",
           "team": "VGK",
           "pos": "L",
-          "gp": 41,
+          "gp": 42,
           "g": 11,
           "a": 16,
           "pts": 27
@@ -1611,10 +1611,10 @@
           "name": "David Reinbacher",
           "team": "MTL",
           "pos": "D",
-          "gp": 13,
-          "g": 0,
+          "gp": 14,
+          "g": 1,
           "a": 4,
-          "pts": 4
+          "pts": 5
         },
         {
           "id": null,
@@ -1669,8 +1669,8 @@
           "g": null
         }
       ],
-      "sk_pts": 550,
-      "score": 627,
+      "sk_pts": 556,
+      "score": 633,
       "picks": {
         "2027": {
           "regular": [
@@ -1926,8 +1926,8 @@
           "team": "VGK",
           "pos": "L",
           "g": 7,
-          "a": 19,
-          "pts": 26
+          "a": 20,
+          "pts": 27
         },
         {
           "id": 8477946,
@@ -1952,9 +1952,9 @@
           "name": "Braeden Bowman",
           "team": "VGK",
           "pos": "R",
-          "g": 7,
+          "g": 8,
           "a": 8,
-          "pts": 15
+          "pts": 16
         },
         {
           "id": 8484984,
@@ -1971,8 +1971,8 @@
           "team": "UTA",
           "pos": "D",
           "g": 7,
-          "a": 20,
-          "pts": 27
+          "a": 21,
+          "pts": 28
         },
         {
           "id": 8476906,
@@ -2099,20 +2099,20 @@
           "name": "Kent Johnson",
           "team": "CBJ",
           "pos": "C",
-          "gp": 39,
+          "gp": 40,
           "g": 14,
-          "a": 20,
-          "pts": 34
+          "a": 21,
+          "pts": 35
         },
         {
           "id": 8482775,
           "name": "Oliver Kapanen",
           "team": "MTL",
           "pos": "C",
-          "gp": 34,
+          "gp": 35,
           "g": 8,
-          "a": 7,
-          "pts": 15
+          "a": 8,
+          "pts": 16
         },
         {
           "id": null,
@@ -2149,7 +2149,7 @@
           "name": "Jack McBain",
           "team": "UTA",
           "pos": "C",
-          "gp": 41,
+          "gp": 42,
           "g": 4,
           "a": 10,
           "pts": 14
@@ -2159,7 +2159,7 @@
           "name": "Dawson Mercer",
           "team": "WPG",
           "pos": "C",
-          "gp": 41,
+          "gp": 42,
           "g": 7,
           "a": 12,
           "pts": 19
@@ -2179,10 +2179,10 @@
           "name": "Cole Perfetti",
           "team": "WPG",
           "pos": "C",
-          "gp": 41,
+          "gp": 42,
           "g": 12,
-          "a": 18,
-          "pts": 30
+          "a": 19,
+          "pts": 31
         },
         {
           "id": 8484958,
@@ -2277,8 +2277,8 @@
           "so": 1
         }
       ],
-      "sk_pts": 432,
-      "score": 475,
+      "sk_pts": 435,
+      "score": 478,
       "picks": {
         "2027": {
           "regular": [
@@ -2471,8 +2471,8 @@
           "team": "COL",
           "pos": "C",
           "g": 15,
-          "a": 21,
-          "pts": 36
+          "a": 22,
+          "pts": 37
         },
         {
           "id": 8479318,
@@ -2489,17 +2489,17 @@
           "team": "OTT",
           "pos": "C",
           "g": 21,
-          "a": 23,
-          "pts": 44
+          "a": 24,
+          "pts": 45
         },
         {
           "id": 8477404,
           "name": "Jake Guentzel",
           "team": "TBL",
           "pos": "C",
-          "g": 19,
+          "g": 20,
           "a": 21,
-          "pts": 40
+          "pts": 41
         },
         {
           "id": 8482078,
@@ -2507,8 +2507,8 @@
           "team": "DET",
           "pos": "L",
           "g": 16,
-          "a": 24,
-          "pts": 40
+          "a": 25,
+          "pts": 41
         },
         {
           "id": 8476468,
@@ -2516,17 +2516,17 @@
           "team": "NYR",
           "pos": "C",
           "g": 10,
-          "a": 26,
-          "pts": 36
+          "a": 28,
+          "pts": 38
         },
         {
           "id": 8476460,
           "name": "Mark Scheifele",
           "team": "WPG",
           "pos": "C",
-          "g": 13,
+          "g": 14,
           "a": 30,
-          "pts": 43
+          "pts": 44
         },
         {
           "id": 8477402,
@@ -2534,8 +2534,8 @@
           "team": "STL",
           "pos": "L",
           "g": 8,
-          "a": 13,
-          "pts": 21
+          "a": 14,
+          "pts": 22
         },
         {
           "id": 8483445,
@@ -2579,8 +2579,8 @@
           "team": "NYR",
           "pos": "D",
           "g": 3,
-          "a": 35,
-          "pts": 38
+          "a": 36,
+          "pts": 39
         },
         {
           "id": 8480069,
@@ -2606,8 +2606,8 @@
           "team": "OTT",
           "pos": "D",
           "g": 3,
-          "a": 16,
-          "pts": 19
+          "a": 18,
+          "pts": 21
         },
         {
           "id": 8480839,
@@ -2758,20 +2758,20 @@
           "name": "Rutger McGroarty",
           "team": "PIT",
           "pos": "R",
-          "gp": 23,
+          "gp": 24,
           "g": 6,
-          "a": 6,
-          "pts": 12
+          "a": 7,
+          "pts": 13
         },
         {
           "id": 8481580,
           "name": "Connor McMichael",
           "team": "STL",
           "pos": "L",
-          "gp": 36,
-          "g": 5,
+          "gp": 37,
+          "g": 6,
           "a": 12,
-          "pts": 17
+          "pts": 18
         },
         {
           "id": 8484387,
@@ -2868,10 +2868,10 @@
           "name": "Simon Nemec",
           "team": "CGY",
           "pos": "D",
-          "gp": 40,
+          "gp": 41,
           "g": 5,
-          "a": 16,
-          "pts": 21
+          "a": 17,
+          "pts": 22
         },
         {
           "id": null,
@@ -2896,8 +2896,8 @@
           "g": null
         }
       ],
-      "sk_pts": 592,
-      "score": 655,
+      "sk_pts": 603,
+      "score": 666,
       "picks": {
         "2027": {
           "regular": [
@@ -3089,9 +3089,9 @@
           "name": "Sebastian Aho",
           "team": "CAR",
           "pos": "C",
-          "g": 20,
+          "g": 21,
           "a": 32,
-          "pts": 52
+          "pts": 53
         },
         {
           "id": 8480018,
@@ -3099,8 +3099,8 @@
           "team": "MTL",
           "pos": "C",
           "g": 15,
-          "a": 23,
-          "pts": 38
+          "a": 24,
+          "pts": 39
         },
         {
           "id": 8477500,
@@ -3116,9 +3116,9 @@
           "name": "Mitch Marner",
           "team": "VGK",
           "pos": "R",
-          "g": 9,
+          "g": 10,
           "a": 38,
-          "pts": 47
+          "pts": 48
         },
         {
           "id": 8477933,
@@ -3134,18 +3134,18 @@
           "name": "Sidney Crosby",
           "team": "PIT",
           "pos": "C",
-          "g": 13,
+          "g": 14,
           "a": 14,
-          "pts": 27
+          "pts": 28
         },
         {
           "id": 8476455,
           "name": "Gabriel Landeskog",
           "team": "COL",
           "pos": "L",
-          "g": 10,
+          "g": 11,
           "a": 13,
-          "pts": 23
+          "pts": 24
         },
         {
           "id": 8484144,
@@ -3162,8 +3162,8 @@
           "team": "WSH",
           "pos": "R",
           "g": 5,
-          "a": 10,
-          "pts": 15
+          "a": 12,
+          "pts": 17
         },
         {
           "id": 8476448,
@@ -3171,8 +3171,8 @@
           "team": "VGK",
           "pos": "C",
           "g": 15,
-          "a": 8,
-          "pts": 23
+          "a": 9,
+          "pts": 24
         },
         {
           "id": 8475184,
@@ -3243,8 +3243,8 @@
           "team": "MTL",
           "pos": "D",
           "g": 2,
-          "a": 9,
-          "pts": 11
+          "a": 10,
+          "pts": 12
         }
       ],
       "goalies": [
@@ -3301,14 +3301,14 @@
           "name": "Carter Hart",
           "team": "VGK",
           "pos": "G",
-          "gp": 21,
+          "gp": 22,
           "w": 9,
-          "l": 7,
+          "l": 8,
           "otl": 5,
           "a": 0,
           "g": 0,
           "so": 0,
-          "pj": 21
+          "pj": 22
         },
         {
           "id": 8476854,
@@ -3357,7 +3357,7 @@
           "name": "Emmitt Finnie",
           "team": "DET",
           "pos": "C",
-          "gp": 40,
+          "gp": 41,
           "g": 13,
           "a": 9,
           "pts": 22
@@ -3427,27 +3427,27 @@
           "name": "Jimmy Snuggerud",
           "team": "STL",
           "pos": "R",
-          "gp": 38,
+          "gp": 39,
           "g": 21,
-          "a": 13,
-          "pts": 34
+          "a": 14,
+          "pts": 35
         },
         {
           "id": 8481725,
           "name": "Elmer Soderblom",
           "team": "PIT",
           "pos": "L",
-          "gp": 10,
-          "g": 2,
+          "gp": 11,
+          "g": 3,
           "a": 2,
-          "pts": 4
+          "pts": 5
         },
         {
           "id": 8482088,
           "name": "Justin Sourdif",
           "team": "WSH",
           "pos": "C",
-          "gp": 35,
+          "gp": 36,
           "g": 5,
           "a": 7,
           "pts": 12
@@ -3511,8 +3511,8 @@
           "g": null
         }
       ],
-      "sk_pts": 461,
-      "score": 561,
+      "sk_pts": 470,
+      "score": 570,
       "picks": {
         "2027": {
           "regular": [
@@ -3758,9 +3758,9 @@
           "name": "Vincent Trocheck",
           "team": "UTA",
           "pos": "C",
-          "g": 10,
+          "g": 11,
           "a": 15,
-          "pts": 25
+          "pts": 26
         },
         {
           "id": 8477935,
@@ -3794,9 +3794,9 @@
           "name": "Pierre-Luc Dubois",
           "team": "WSH",
           "pos": "C",
-          "g": 10,
-          "a": 13,
-          "pts": 23
+          "g": 11,
+          "a": 14,
+          "pts": 25
         },
         {
           "id": 8482720,
@@ -3830,9 +3830,9 @@
           "name": "Moritz Seider",
           "team": "DET",
           "pos": "D",
-          "g": 1,
+          "g": 2,
           "a": 23,
-          "pts": 24
+          "pts": 25
         },
         {
           "id": 8478882,
@@ -3840,8 +3840,8 @@
           "team": "NYR",
           "pos": "D",
           "g": 4,
-          "a": 11,
-          "pts": 15
+          "a": 12,
+          "pts": 16
         },
         {
           "id": 8475200,
@@ -3881,8 +3881,8 @@
           "name": "Linus Ullmark",
           "team": "OTT",
           "pos": "G",
-          "pj": 25,
-          "w": 19,
+          "pj": 26,
+          "w": 20,
           "l": 5,
           "otl": 1,
           "a": 0,
@@ -3906,7 +3906,7 @@
           "name": "Ivan Provorov",
           "team": "CBJ",
           "pos": "D",
-          "gp": 28,
+          "gp": 29,
           "g": 4,
           "a": 4,
           "pts": 8
@@ -3962,7 +3962,7 @@
           "name": "Matvei Gridin",
           "team": "CGY",
           "pos": "R",
-          "gp": 40,
+          "gp": 41,
           "g": 9,
           "a": 16,
           "pts": 25
@@ -4072,10 +4072,10 @@
           "name": "Cole Sillinger",
           "team": "CBJ",
           "pos": "C",
-          "gp": 39,
-          "g": 9,
+          "gp": 40,
+          "g": 10,
           "a": 8,
-          "pts": 17
+          "pts": 18
         },
         {
           "id": 8483524,
@@ -4092,7 +4092,7 @@
           "name": "Denton Mateychuk",
           "team": "CBJ",
           "pos": "D",
-          "gp": 35,
+          "gp": 36,
           "g": 5,
           "a": 8,
           "pts": 13
@@ -4116,13 +4116,13 @@
           "name": "Jacob Fowler",
           "team": "MTL",
           "pos": "G",
-          "gp": 24,
-          "w": 13,
+          "gp": 25,
+          "w": 14,
           "l": 6,
           "otl": 5,
           "a": 0,
           "g": 0,
-          "pj": 24,
+          "pj": 25,
           "so": 2
         },
         {
@@ -4130,18 +4130,18 @@
           "name": "Dustin Wolf",
           "team": "CGY",
           "pos": "G",
-          "gp": 25,
-          "w": 9,
+          "gp": 26,
+          "w": 10,
           "l": 9,
           "otl": 4,
           "a": 0,
           "g": 0,
-          "pj": 25,
+          "pj": 26,
           "so": 0
         }
       ],
-      "sk_pts": 470,
-      "score": 543,
+      "sk_pts": 475,
+      "score": 550,
       "picks": {
         "2027": {
           "regular": [
@@ -4322,7 +4322,7 @@
           ]
         }
       },
-      "go_pts": 73
+      "go_pts": 75
     },
     {
       "name": "COLORADO",
@@ -4334,8 +4334,8 @@
           "team": "VGK",
           "pos": "C",
           "g": 14,
-          "a": 33,
-          "pts": 47
+          "a": 34,
+          "pts": 48
         },
         {
           "id": 8475913,
@@ -4369,9 +4369,9 @@
           "name": "Alex Tuch",
           "team": "WSH",
           "pos": "R",
-          "g": 20,
-          "a": 10,
-          "pts": 30
+          "g": 21,
+          "a": 11,
+          "pts": 32
         },
         {
           "id": 8478010,
@@ -4387,9 +4387,9 @@
           "name": "Charlie Coyle",
           "team": "CBJ",
           "pos": "C",
-          "g": 12,
+          "g": 14,
           "a": 15,
-          "pts": 27
+          "pts": 29
         },
         {
           "id": 8475172,
@@ -4423,18 +4423,18 @@
           "name": "Alex Ovechkin",
           "team": "WSH",
           "pos": "L",
-          "g": 3,
-          "a": 10,
-          "pts": 13
+          "g": 4,
+          "a": 11,
+          "pts": 15
         },
         {
           "id": 8483457,
           "name": "Lane Hutson",
           "team": "MTL",
           "pos": "D",
-          "g": 7,
-          "a": 33,
-          "pts": 40
+          "g": 8,
+          "a": 34,
+          "pts": 42
         },
         {
           "id": 8478038,
@@ -4550,8 +4550,8 @@
           "team": "PIT",
           "pos": "R",
           "g": 4,
-          "a": 5,
-          "pts": 9
+          "a": 6,
+          "pts": 10
         }
       ],
       "farm": [
@@ -4570,7 +4570,7 @@
           "name": "Kirby Dach",
           "team": "DET",
           "pos": "C",
-          "gp": 39,
+          "gp": 40,
           "g": 3,
           "a": 14,
           "pts": 17
@@ -4590,7 +4590,7 @@
           "name": "Joel Farabee",
           "team": "CGY",
           "pos": "L",
-          "gp": 40,
+          "gp": 41,
           "g": 13,
           "a": 17,
           "pts": 30
@@ -4620,7 +4620,7 @@
           "name": "Barrett Hayton",
           "team": "UTA",
           "pos": "C",
-          "gp": 41,
+          "gp": 42,
           "g": 5,
           "a": 12,
           "pts": 17
@@ -4650,10 +4650,10 @@
           "name": "Tye Kartye",
           "team": "NYR",
           "pos": "L",
-          "gp": 40,
-          "g": 10,
+          "gp": 41,
+          "g": 12,
           "a": 10,
-          "pts": 20
+          "pts": 22
         },
         {
           "id": 8485402,
@@ -4700,10 +4700,10 @@
           "name": "Philip Broberg",
           "team": "STL",
           "pos": "D",
-          "gp": 41,
-          "g": 8,
+          "gp": 42,
+          "g": 9,
           "a": 19,
-          "pts": 27
+          "pts": 28
         },
         {
           "id": null,
@@ -4764,8 +4764,8 @@
           "so": 0
         }
       ],
-      "sk_pts": 484,
-      "score": 565,
+      "sk_pts": 493,
+      "score": 574,
       "picks": {
         "2027": {
           "regular": [
@@ -4958,8 +4958,8 @@
           "team": "COL",
           "pos": "C",
           "g": 13,
-          "a": 23,
-          "pts": 36
+          "a": 24,
+          "pts": 37
         },
         {
           "id": 8479314,
@@ -5011,9 +5011,9 @@
           "name": "Wyatt Johnston",
           "team": "DAL",
           "pos": "C",
-          "g": 21,
-          "a": 23,
-          "pts": 44
+          "g": 23,
+          "a": 24,
+          "pts": 47
         },
         {
           "id": 8480002,
@@ -5092,9 +5092,9 @@
           "name": "MacKenzie Weegar",
           "team": "UTA",
           "pos": "D",
-          "g": 2,
-          "a": 11,
-          "pts": 13
+          "g": 3,
+          "a": 12,
+          "pts": 15
         },
         {
           "id": 8477504,
@@ -5149,7 +5149,7 @@
           "name": "Esa Lindell",
           "team": "DAL",
           "pos": "D",
-          "gp": 33,
+          "gp": 34,
           "g": 1,
           "a": 4,
           "pts": 5
@@ -5159,14 +5159,14 @@
           "name": "Scott Wedgewood",
           "team": "COL",
           "pos": "G",
-          "gp": 14,
+          "gp": 15,
           "w": 6,
-          "l": 4,
+          "l": 5,
           "otl": 4,
           "a": 0,
           "g": 0,
           "so": 2,
-          "pj": 14
+          "pj": 15
         }
       ],
       "farm": [
@@ -5215,10 +5215,10 @@
           "name": "Dylan Holloway",
           "team": "STL",
           "pos": "L",
-          "gp": 41,
-          "g": 13,
-          "a": 17,
-          "pts": 30
+          "gp": 42,
+          "g": 14,
+          "a": 18,
+          "pts": 32
         },
         {
           "id": null,
@@ -5235,10 +5235,10 @@
           "name": "Ryan Leonard",
           "team": "WSH",
           "pos": "R",
-          "gp": 37,
+          "gp": 38,
           "g": 14,
-          "a": 17,
-          "pts": 31
+          "a": 18,
+          "pts": 32
         },
         {
           "id": null,
@@ -5295,10 +5295,10 @@
           "name": "Cole Hutson",
           "team": "WSH",
           "pos": "D",
-          "gp": 37,
-          "g": 14,
+          "gp": 38,
+          "g": 15,
           "a": 21,
-          "pts": 35
+          "pts": 36
         },
         {
           "id": 8483466,
@@ -5377,8 +5377,8 @@
           "so": 0
         }
       ],
-      "sk_pts": 478,
-      "score": 535,
+      "sk_pts": 484,
+      "score": 541,
       "picks": {
         "2027": {
           "regular": [
@@ -5588,9 +5588,9 @@
           "name": "Cole Caufield",
           "team": "MTL",
           "pos": "R",
-          "g": 16,
-          "a": 15,
-          "pts": 31
+          "g": 17,
+          "a": 16,
+          "pts": 33
         },
         {
           "id": 8471215,
@@ -5598,8 +5598,8 @@
           "team": "PIT",
           "pos": "C",
           "g": 11,
-          "a": 21,
-          "pts": 32
+          "a": 22,
+          "pts": 33
         },
         {
           "id": 8477409,
@@ -5651,9 +5651,9 @@
           "name": "Aliaksei Protas",
           "team": "WSH",
           "pos": "L",
-          "g": 7,
-          "a": 16,
-          "pts": 23
+          "g": 9,
+          "a": 17,
+          "pts": 26
         },
         {
           "id": 8477495,
@@ -5670,8 +5670,8 @@
           "team": "DAL",
           "pos": "D",
           "g": 7,
-          "a": 15,
-          "pts": 22
+          "a": 17,
+          "pts": 24
         },
         {
           "id": 8476462,
@@ -5736,9 +5736,9 @@
           "name": "Andrei Vasilevskiy",
           "team": "TBL",
           "pos": "G",
-          "pj": 28,
+          "pj": 29,
           "w": 13,
-          "l": 10,
+          "l": 11,
           "otl": 4,
           "a": 1,
           "g": 0,
@@ -5764,7 +5764,7 @@
           "name": "Brent Burns",
           "team": "COL",
           "pos": "D",
-          "gp": 38,
+          "gp": 39,
           "g": 1,
           "a": 11,
           "pts": 12
@@ -5799,7 +5799,7 @@
           "name": "Viggo Björck",
           "team": "WPG",
           "pos": "C",
-          "gp": 41,
+          "gp": 42,
           "g": 3,
           "a": 9,
           "pts": 12
@@ -5809,7 +5809,7 @@
           "name": "Zachary Bolduc",
           "team": "MTL",
           "pos": "R",
-          "gp": 34,
+          "gp": 35,
           "g": 11,
           "a": 5,
           "pts": 16
@@ -5869,10 +5869,10 @@
           "name": "Adam Fantilli",
           "team": "CBJ",
           "pos": "C",
-          "gp": 36,
+          "gp": 37,
           "g": 12,
-          "a": 6,
-          "pts": 18
+          "a": 7,
+          "pts": 19
         },
         {
           "id": null,
@@ -5899,10 +5899,10 @@
           "name": "Ville Koivunen",
           "team": "PIT",
           "pos": "R",
-          "gp": 35,
+          "gp": 36,
           "g": 4,
-          "a": 12,
-          "pts": 16
+          "a": 13,
+          "pts": 17
         },
         {
           "id": null,
@@ -6001,8 +6001,8 @@
           "so": 1
         }
       ],
-      "sk_pts": 425,
-      "score": 472,
+      "sk_pts": 433,
+      "score": 480,
       "picks": {
         "2027": {
           "regular": [

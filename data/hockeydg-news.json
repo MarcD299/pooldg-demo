@@ -1,55 +1,55 @@
 {
-  "date": "2026-12-31",
-  "date_fr": "31 décembre 2026",
+  "date": "2027-01-01",
+  "date_fr": "1 janvier 2027",
   "source": "HockeyDG.com",
   "articles": [
     {
-      "date": "2026-12-30",
-      "date_fr": "30 décembre 2026",
-      "date_courte": "30 déc.",
+      "date": "2026-12-31",
+      "date_fr": "31 décembre 2026",
+      "date_courte": "31 déc.",
       "league": "NHL",
-      "title": "Le Canadien perd le match en première période, Columbus repart avec les deux points",
-      "anchor": "article-fr-le-canadien-perd-le-match-en-premiere-periode-columbus-repart-avec-les-deux-points-2026-12-30"
+      "title": "Lane Hutson efface Guy Lapointe des livres : 80 points en 2026, un record vieux de 50 ans",
+      "anchor": "article-fr-lane-hutson-efface-guy-lapointe-des-livres-80-points-en-2026-un-record-vieux-de-50-ans-2026-12-31"
     },
     {
-      "date": "2026-12-30",
-      "date_fr": "30 décembre 2026",
-      "date_courte": "30 déc.",
+      "date": "2026-12-31",
+      "date_fr": "31 décembre 2026",
+      "date_courte": "31 déc.",
       "league": "NHL",
-      "title": "Giroux atteint les 800 passes, Forsberg sauve Nashville à deux secondes de la fin",
-      "anchor": "article-fr-giroux-atteint-les-800-passes-forsberg-sauve-nashville-a-deux-secondes-de-la-fin-2026-12-30"
+      "title": "Le 1 000e point de Panarin lance la remontée des Kings, Toronto s'écroule encore",
+      "anchor": "article-fr-le-1-000e-point-de-panarin-lance-la-remontee-des-kings-toronto-s-ecroule-encore-2026-12-31"
     },
     {
-      "date": "2026-12-30",
-      "date_fr": "30 décembre 2026",
-      "date_courte": "30 déc.",
-      "league": "PWHL",
-      "title": "Hamilton signe sa première victoire en temps réglementaire, la Victoire perd un quatrième match de suite",
-      "anchor": "article-fr-hamilton-signe-sa-premiere-victoire-en-temps-reglementaire-la-victoire-perd-un-quatrieme-match-de-suite-2026-12-30"
+      "date": "2026-12-31",
+      "date_fr": "31 décembre 2026",
+      "date_courte": "31 déc.",
+      "league": "AHL",
+      "title": "Le Rocket s'écroule en troisième période : sixième défaite de suite à la Place Bell",
+      "anchor": "article-fr-le-rocket-s-ecroule-en-troisieme-periode-sixieme-defaite-de-suite-a-la-place-bell-2026-12-31"
     },
     {
-      "date": "2026-12-30",
-      "date_fr": "30 décembre 2026",
-      "date_courte": "30 déc.",
+      "date": "2026-12-31",
+      "date_fr": "31 décembre 2026",
+      "date_courte": "31 déc.",
       "league": "IIHF",
-      "title": "Mondial junior : le Canada et la Tchéquie parfaits, les États-Unis arrachent la première place",
-      "anchor": "article-fr-mondial-junior-le-canada-et-la-tchequie-parfaits-les-etats-unis-arrachent-la-premiere-place-2026-12-30"
+      "title": "Mondial junior : la Lettonie et la Slovaquie en quarts, le Canada joue la première place ce soir",
+      "anchor": "article-fr-mondial-junior-la-lettonie-et-la-slovaquie-en-quarts-le-canada-joue-la-premiere-place-ce-soir-2026-12-31"
+    },
+    {
+      "date": "2026-12-31",
+      "date_fr": "31 décembre 2026",
+      "date_courte": "31 déc.",
+      "league": "NATIONAL-LEAGUE",
+      "title": "Nick Leddy, 1 074 matchs dans la NHL, relance sa saison à Zoug",
+      "anchor": "article-fr-nick-leddy-1-074-matchs-dans-la-nhl-relance-sa-saison-a-zoug-2026-12-31"
     },
     {
       "date": "2026-12-30",
       "date_fr": "30 décembre 2026",
       "date_courte": "30 déc.",
-      "league": "OHL",
-      "title": "Dale Hunter derrière le banc pour un 1 600e match, et London gagne",
-      "anchor": "article-fr-dale-hunter-derriere-le-banc-pour-un-1-600e-match-et-london-gagne-2026-12-30"
-    },
-    {
-      "date": "2026-12-29",
-      "date_fr": "29 décembre 2026",
-      "date_courte": "29 déc.",
       "league": "NHL",
-      "title": "« Quelques jours vraiment épeurants » : Jeremy Swayman révèle une alerte cardiaque",
-      "anchor": "article-fr-quelques-jours-vraiment-epeurants-jeremy-swayman-revele-une-alerte-cardiaque-2026-12-29"
+      "title": "Kucherov suspendu par le Lightning : Tampa Bay tourne la page et cherche un échange",
+      "anchor": "article-fr-kucherov-suspendu-par-le-lightning-tampa-bay-tourne-la-page-et-cherche-un-echange-2026-12-30"
     }
   ]
 }
